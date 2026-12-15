@@ -1,0 +1,40 @@
+{
+  "carla_runtime_status": "not_run",
+  "coordinate_frame": "local_cartesian",
+  "curvature": 0.0,
+  "driving_lane_count": 3,
+  "grade": 0.0,
+  "junction_count": 0,
+  "lane_section_count": 1,
+  "lanes": [
+    {
+      "center_y_m": 3.75,
+      "direction": "+X (RHT right-side convention)",
+      "logical_id": "L1",
+      "opendrive_lane_id": -1,
+      "outer_marking": "broken",
+      "width_m": 3.75
+    },
+    {
+      "center_y_m": 0.0,
+      "direction": "+X (RHT right-side convention)",
+      "logical_id": "L2",
+      "opendrive_lane_id": -2,
+      "outer_marking": "broken",
+      "width_m": 3.75
+    },
+    {
+      "center_y_m": -3.75,
+      "direction": "+X (RHT right-side convention)",
+      "logical_id": "L3",
+      "opendrive_lane_id": -3,
+      "outer_marking": "solid",
+      "width_m": 3.75
+    }
+  ],
+  "reference_y_m": 5.625,
+  "road_count": 1,
+  "road_length_m": 1000.0,
+  "status": "offline_passed",
+  "total_width_m": 11.25
+}

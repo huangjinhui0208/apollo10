@@ -1,0 +1,86 @@
+.record-business-panel { display: grid; gap: 24px; margin-top: 28px; color: var(--text); }
+.record-business-panel .rb-missing { color: var(--secondary); font-size: 12px; }
+.rb-scene-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.rb-business-summary { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; padding: 10px 0 18px; border-bottom: 1px solid var(--border); }
+.rb-business-summary > div { display: flex; flex-direction: column; gap: 9px; }
+.rb-business-summary span { font-size: 11px; color: var(--secondary); }
+.rb-business-summary strong { font-size: 15px; font-weight: 550; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.rb-scene-options { display: flex; flex-wrap: wrap; gap: 18px; padding: 16px 0; color: var(--secondary); font-size: 11px; align-items: center; }
+.rb-scene-options label { display: inline-flex; align-items: center; gap: 7px; color: var(--text); cursor: pointer; }
+.rb-scene-options input { accent-color: #477eb6; }
+.rb-scene-scroll { overflow-x: auto; }
+.rb-scene { position: relative; width: 100%; min-width: 600px; aspect-ratio: 760 / 420; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--background); }
+.rb-scene svg { position: absolute; inset: 0; display: block; }
+.rb-scene-grid { stroke: var(--border); stroke-width: .75; stroke-dasharray: 2 5; }
+.rb-axis-label { fill: var(--secondary); font-size: 9px; font-family: ui-monospace, Consolas, monospace; }
+.rb-prediction-path { fill: none; stroke: #8c6bb1; stroke-width: 1.35; }
+.rb-planning-path { fill: none; stroke: #477eb6; stroke-width: 2.6; stroke-linejoin: round; stroke-linecap: round; }
+.rb-planning-path.is-past { stroke-dasharray: 5 4; opacity: .65; stroke-width: 2; }
+.rb-obstacle-shape { fill: #7d929620; stroke: #7d9296; stroke-width: 1; }
+.rb-obstacle-shape.is-selected { fill: #8c6bb12d; stroke: #8c6bb1; stroke-width: 1.8; }
+.rb-plan-anchor { stroke: #477eb6; stroke-width: 1.4; }
+.rb-control-target { fill: #d18b38; stroke: var(--background); stroke-width: 1.1; }
+.rb-ego-point { fill: var(--background); stroke: #d18b38; stroke-width: 2; }
+.rb-obstacle-mark { position: absolute; width: 9px; height: 9px; border-radius: 50%; border: 1.2px solid #7d9296; background: var(--background); padding: 0; transform: translate(-50%, -50%); cursor: pointer; }
+.rb-obstacle-mark.is-selected { background: #8c6bb1; border-color: #8c6bb1; box-shadow: 0 0 0 3px #8c6bb132; z-index: 2; }
+.rb-obstacle-mark:focus-visible, .rb-obstacle-mark:hover { outline: 2px solid var(--text); outline-offset: 3px; z-index: 3; }
+.rb-scene-legend { display: flex; flex-wrap: wrap; gap: 14px; padding: 14px 0 8px; font-size: 10px; color: var(--secondary); }
+.rb-scene-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.rb-scene-legend i { display: inline-block; width: 10px; height: 3px; border-radius: 1px; }
+.rb-scene-legend .is-dashed { height: 0; border-top: 2px dashed; }
+.rb-scene-legend .is-obstacle { height: 7px; width: 9px; border: 1px solid #7d9296; }
+.rb-coordinate-note, .rb-replan-reason { color: var(--secondary); font-size: 10px; line-height: 1.8; margin: 6px 0; font-variant-numeric: tabular-nums; }
+.rb-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 12px; padding: 35px 20px; color: var(--secondary); font-size: 12px; line-height: 1.8; }
+.rb-empty strong { color: var(--text); font-size: 15px; font-weight: 550; }
+.rb-empty span { max-width: 600px; }
+.rb-scene-unavailable { min-height: 320px; border: 1px solid var(--border); border-radius: 8px; }
+.rb-record-table { border-top: 1px solid var(--border); margin-top: 16px; font-size: 11px; }
+.rb-record-table > summary { color: var(--secondary); padding-top: 14px; cursor: pointer; }
+.rb-table-scroll { overflow: auto; max-height: 350px; margin-top: 12px; }
+.rb-record-table table { min-width: 100%; border-collapse: collapse; font-size: 11px; }
+.rb-record-table th, .rb-record-table td { text-align: right; white-space: nowrap; padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; font-variant-numeric: tabular-nums; }
+.rb-record-table th { color: var(--secondary); font-weight: 500; position: sticky; top: 0; background: var(--background); }
+.rb-record-table th:first-child, .rb-record-table td:first-child { text-align: left; }
+.rb-record-table tr.is-selected td { background: color-mix(in srgb, #d18b38 8%, transparent); }
+.rb-record-table td button { color: #477eb6; border: none; padding: 0; background: transparent; cursor: pointer; font: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.rb-record-table pre { max-height: 300px; max-width: 100%; font: 10px/1.7 ui-monospace, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; overflow: auto; text-align: left; }
+.rb-record-table td pre { min-width: 280px; max-width: 440px; }
+.rb-control-coverage { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 8px 0 20px; color: var(--secondary); font-size: 11px; }
+.rb-control-charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.rb-control-selections { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; max-height: 130px; overflow-y: auto; padding: 5px 1px; }
+.rb-control-selections button { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--border); border-radius: 5px; background: var(--background); color: var(--secondary); padding: 5px 8px; font: 10px ui-monospace, Consolas, monospace; cursor: pointer; }
+.rb-control-selections i { width: 5px; height: 5px; border: 1px solid var(--secondary); background: var(--secondary); border-radius: 50%; }
+.rb-control-selections .is-unmatched i { background: transparent; }
+.rb-control-selections .has-miss i { background: #cf5b55; border-color: #cf5b55; }
+.rb-control-selections .is-selected { border-color: #d18b38; color: var(--text); background: #d18b3810; }
+.rb-control-selections .is-selected i { background: #d18b38; border-color: #d18b38; }
+.rb-control-selections button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+.rb-control-key { color: var(--secondary); font-size: 10px; line-height: 1.8; margin: 8px 0 16px; }
+.rb-control-detail { border: 1px solid var(--border); border-radius: 8px; padding: 16px; }
+.rb-control-detail-title { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 12px; }
+.rb-control-detail-title strong { font-weight: 550; }
+.rb-control-detail-title > span { color: var(--secondary); font-size: 11px; }
+.rb-identity-note { color: var(--secondary); font-size: 11px; line-height: 1.8; margin: 12px 0 0; }
+.rb-control-detail dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 22px; margin: 18px 0 0; }
+.rb-control-detail dl > div { display: flex; flex-direction: column; gap: 5px; font-size: 11px; }
+.rb-control-detail dt { color: var(--secondary); font-size: 10px; }
+.rb-control-detail dd { margin: 0; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.rb-miss-text { color: #cf5b55; }
+@media (max-width: 1000px) { .rb-business-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 22px; } .rb-control-charts { grid-template-columns: 1fr; gap: 22px; } .rb-control-detail dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .rb-business-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rb-control-detail dl { grid-template-columns: 1fr; } .rb-control-coverage { line-height: 1.7; } }
+
+.rb-speed-slot { position: relative; min-width: 0; }
+.rb-plot-empty { position: absolute; inset: 65px 35px 75px; display: grid; align-content: center; justify-content: center; text-align: center; color: var(--secondary); font-size: 12px; line-height: 1.9; pointer-events: none; z-index: 1; }
+
+.rb-lane-boundary { fill: none; stroke: var(--secondary); stroke-width: .85; opacity: .38; }
+.rb-lane-centerline { fill: none; stroke: var(--secondary); stroke-width: .7; stroke-dasharray: 4 5; opacity: .28; }
+.rb-map-lane.is-reference .rb-lane-boundary, .rb-map-lane.is-target .rb-lane-boundary { stroke: #6b8a79; stroke-width: 1.15; opacity: .72; }
+.rb-map-lane.is-reference .rb-lane-centerline, .rb-map-lane.is-target .rb-lane-centerline { stroke: #6b8a79; stroke-width: 1.15; opacity: .85; }
+.rb-lane-label { position: absolute; transform: translateY(-100%); padding: 1px 4px; border: 0; border-radius: 3px; background: var(--background); color: var(--text); font: 11px/16px ui-monospace, Consolas, monospace; white-space: nowrap; cursor: help; opacity: .9; }
+.rb-lane-label:focus-visible, .rb-lane-label:hover { outline: 1px solid var(--text); opacity: 1; }
+.rb-lane-options { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; padding: 0 0 14px; font-size: 11px; color: var(--secondary); }
+.rb-lane-options label { color: var(--text); display: inline-flex; gap: 7px; align-items: center; cursor: pointer; }
+.rb-lane-summary { display: grid; gap: 5px; margin: 12px 0; color: var(--secondary); font: 10px/1.8 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+.rb-lane-legend .rb-lane-key { background: var(--secondary); }
+.rb-lane-legend .is-dashed.rb-lane-key { background: none; border-color: var(--secondary); }
+.rb-lane-legend .rb-reference-key { border-color: #6b8a79; }

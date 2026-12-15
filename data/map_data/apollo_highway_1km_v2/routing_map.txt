@@ -1,0 +1,151 @@
+hdmap_version: "1"
+hdmap_district: "ApolloHighway_1km"
+node {
+  lane_id: "road_1_lane_0_-1"
+  length: 1000
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 1000
+    }
+  }
+  cost: 387.31382624430023
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 0
+          y: 3.75
+          z: 0
+        }
+        point {
+          x: 1000
+          y: 3.75
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 0
+        y: 3.75
+        z: 0
+      }
+      heading: 0
+      length: 1000
+    }
+  }
+  is_virtual: false
+  road_id: "road_1"
+}
+node {
+  lane_id: "road_1_lane_0_-2"
+  length: 1000
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 1000
+    }
+  }
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 1000
+    }
+  }
+  cost: 387.31382624430023
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 0
+          y: 0
+          z: 0
+        }
+        point {
+          x: 1000
+          y: 0
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 0
+        y: 0
+        z: 0
+      }
+      heading: 0
+      length: 1000
+    }
+  }
+  is_virtual: false
+  road_id: "road_1"
+}
+node {
+  lane_id: "road_1_lane_0_-3"
+  length: 1000
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 1000
+    }
+  }
+  cost: 387.31382624430023
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: 0
+          y: -3.75
+          z: 0
+        }
+        point {
+          x: 1000
+          y: -3.75
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: 0
+        y: -3.75
+        z: 0
+      }
+      heading: 0
+      length: 1000
+    }
+  }
+  is_virtual: false
+  road_id: "road_1"
+}
+edge {
+  from_lane_id: "road_1_lane_0_-1"
+  to_lane_id: "road_1_lane_0_-2"
+  cost: 500
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "road_1_lane_0_-2"
+  to_lane_id: "road_1_lane_0_-1"
+  cost: 500
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "road_1_lane_0_-2"
+  to_lane_id: "road_1_lane_0_-3"
+  cost: 500
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "road_1_lane_0_-3"
+  to_lane_id: "road_1_lane_0_-2"
+  cost: 500
+  direction_type: LEFT
+}

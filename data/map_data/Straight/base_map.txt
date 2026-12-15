@@ -1,0 +1,824 @@
+header {
+  version: "1"
+  projection {
+    proj: "+proj=merc +lat_0=0 +lon_0=3 +x_0=0 +y_0=0 +R=6378137 +units=m +no_defs"
+  }
+  rev_major: "1"
+  rev_minor: "4"
+  left: -10000.0
+  top: 9.375
+  right: 10000.0
+  bottom: -9.375
+}
+lane {
+  id {
+    id: "road_1_lane_0_-1"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -10000.0
+          y: 7.5
+          z: 0.0
+        }
+        point {
+          x: 10000.0
+          y: 7.5
+          z: 0.0
+        }
+      }
+      s: 0.0
+      start_position {
+        x: -10000.0
+        y: 7.5
+        z: 0.0
+      }
+      heading: 0.0
+      length: 20000.0
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -10000.0
+            y: 9.375
+            z: 0.0
+          }
+          point {
+            x: 10000.0
+            y: 9.375
+            z: 0.0
+          }
+        }
+        s: 0.0
+        start_position {
+          x: -10000.0
+          y: 9.375
+          z: 0.0
+        }
+        heading: 0.0
+        length: 20000.0
+      }
+    }
+    length: 20000.0
+    virtual: false
+    boundary_type {
+      s: 0.0
+      types: SOLID_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -10000.0
+            y: 5.625
+            z: 0.0
+          }
+          point {
+            x: 10000.0
+            y: 5.625
+            z: 0.0
+          }
+        }
+        s: 0.0
+        start_position {
+          x: -10000.0
+          y: 5.625
+          z: 0.0
+        }
+        heading: 0.0
+        length: 20000.0
+      }
+    }
+    length: 20000.0
+    virtual: false
+    boundary_type {
+      s: 0.0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 20000.0
+  speed_limit: 27.77777777777778
+  right_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-2"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  left_sample {
+    s: 0.0
+    width: 1.875
+  }
+  left_sample {
+    s: 20000.0
+    width: 1.875
+  }
+  right_sample {
+    s: 0.0
+    width: 1.875
+  }
+  right_sample {
+    s: 20000.0
+    width: 1.875
+  }
+  direction: FORWARD
+  left_road_sample {
+    s: 0.0
+    width: 1.875
+  }
+  left_road_sample {
+    s: 20000.0
+    width: 1.875
+  }
+  right_road_sample {
+    s: 0.0
+    width: 16.875
+  }
+  right_road_sample {
+    s: 20000.0
+    width: 16.875
+  }
+}
+lane {
+  id {
+    id: "road_1_lane_0_-2"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -10000.0
+          y: 3.75
+          z: 0.0
+        }
+        point {
+          x: 10000.0
+          y: 3.75
+          z: 0.0
+        }
+      }
+      s: 0.0
+      start_position {
+        x: -10000.0
+        y: 3.75
+        z: 0.0
+      }
+      heading: 0.0
+      length: 20000.0
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -10000.0
+            y: 5.625
+            z: 0.0
+          }
+          point {
+            x: 10000.0
+            y: 5.625
+            z: 0.0
+          }
+        }
+        s: 0.0
+        start_position {
+          x: -10000.0
+          y: 5.625
+          z: 0.0
+        }
+        heading: 0.0
+        length: 20000.0
+      }
+    }
+    length: 20000.0
+    virtual: false
+    boundary_type {
+      s: 0.0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -10000.0
+            y: 1.875
+            z: 0.0
+          }
+          point {
+            x: 10000.0
+            y: 1.875
+            z: 0.0
+          }
+        }
+        s: 0.0
+        start_position {
+          x: -10000.0
+          y: 1.875
+          z: 0.0
+        }
+        heading: 0.0
+        length: 20000.0
+      }
+    }
+    length: 20000.0
+    virtual: false
+    boundary_type {
+      s: 0.0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 20000.0
+  speed_limit: 27.77777777777778
+  left_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-1"
+  }
+  right_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-3"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  left_sample {
+    s: 0.0
+    width: 1.875
+  }
+  left_sample {
+    s: 20000.0
+    width: 1.875
+  }
+  right_sample {
+    s: 0.0
+    width: 1.875
+  }
+  right_sample {
+    s: 20000.0
+    width: 1.875
+  }
+  direction: FORWARD
+  left_road_sample {
+    s: 0.0
+    width: 5.625
+  }
+  left_road_sample {
+    s: 20000.0
+    width: 5.625
+  }
+  right_road_sample {
+    s: 0.0
+    width: 13.125
+  }
+  right_road_sample {
+    s: 20000.0
+    width: 13.125
+  }
+}
+lane {
+  id {
+    id: "road_1_lane_0_-3"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -10000.0
+          y: 0.0
+          z: 0.0
+        }
+        point {
+          x: 10000.0
+          y: 0.0
+          z: 0.0
+        }
+      }
+      s: 0.0
+      start_position {
+        x: -10000.0
+        y: 0.0
+        z: 0.0
+      }
+      heading: 0.0
+      length: 20000.0
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -10000.0
+            y: 1.875
+            z: 0.0
+          }
+          point {
+            x: 10000.0
+            y: 1.875
+            z: 0.0
+          }
+        }
+        s: 0.0
+        start_position {
+          x: -10000.0
+          y: 1.875
+          z: 0.0
+        }
+        heading: 0.0
+        length: 20000.0
+      }
+    }
+    length: 20000.0
+    virtual: false
+    boundary_type {
+      s: 0.0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -10000.0
+            y: -1.875
+            z: 0.0
+          }
+          point {
+            x: 10000.0
+            y: -1.875
+            z: 0.0
+          }
+        }
+        s: 0.0
+        start_position {
+          x: -10000.0
+          y: -1.875
+          z: 0.0
+        }
+        heading: 0.0
+        length: 20000.0
+      }
+    }
+    length: 20000.0
+    virtual: false
+    boundary_type {
+      s: 0.0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 20000.0
+  speed_limit: 27.77777777777778
+  left_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-2"
+  }
+  right_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-4"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  left_sample {
+    s: 0.0
+    width: 1.875
+  }
+  left_sample {
+    s: 20000.0
+    width: 1.875
+  }
+  right_sample {
+    s: 0.0
+    width: 1.875
+  }
+  right_sample {
+    s: 20000.0
+    width: 1.875
+  }
+  direction: FORWARD
+  left_road_sample {
+    s: 0.0
+    width: 9.375
+  }
+  left_road_sample {
+    s: 20000.0
+    width: 9.375
+  }
+  right_road_sample {
+    s: 0.0
+    width: 9.375
+  }
+  right_road_sample {
+    s: 20000.0
+    width: 9.375
+  }
+}
+lane {
+  id {
+    id: "road_1_lane_0_-4"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -10000.0
+          y: -3.75
+          z: 0.0
+        }
+        point {
+          x: 10000.0
+          y: -3.75
+          z: 0.0
+        }
+      }
+      s: 0.0
+      start_position {
+        x: -10000.0
+        y: -3.75
+        z: 0.0
+      }
+      heading: 0.0
+      length: 20000.0
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -10000.0
+            y: -1.875
+            z: 0.0
+          }
+          point {
+            x: 10000.0
+            y: -1.875
+            z: 0.0
+          }
+        }
+        s: 0.0
+        start_position {
+          x: -10000.0
+          y: -1.875
+          z: 0.0
+        }
+        heading: 0.0
+        length: 20000.0
+      }
+    }
+    length: 20000.0
+    virtual: false
+    boundary_type {
+      s: 0.0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -10000.0
+            y: -5.625
+            z: 0.0
+          }
+          point {
+            x: 10000.0
+            y: -5.625
+            z: 0.0
+          }
+        }
+        s: 0.0
+        start_position {
+          x: -10000.0
+          y: -5.625
+          z: 0.0
+        }
+        heading: 0.0
+        length: 20000.0
+      }
+    }
+    length: 20000.0
+    virtual: false
+    boundary_type {
+      s: 0.0
+      types: DOTTED_WHITE
+    }
+  }
+  length: 20000.0
+  speed_limit: 27.77777777777778
+  left_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-3"
+  }
+  right_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-5"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  left_sample {
+    s: 0.0
+    width: 1.875
+  }
+  left_sample {
+    s: 20000.0
+    width: 1.875
+  }
+  right_sample {
+    s: 0.0
+    width: 1.875
+  }
+  right_sample {
+    s: 20000.0
+    width: 1.875
+  }
+  direction: FORWARD
+  left_road_sample {
+    s: 0.0
+    width: 13.125
+  }
+  left_road_sample {
+    s: 20000.0
+    width: 13.125
+  }
+  right_road_sample {
+    s: 0.0
+    width: 5.625
+  }
+  right_road_sample {
+    s: 20000.0
+    width: 5.625
+  }
+}
+lane {
+  id {
+    id: "road_1_lane_0_-5"
+  }
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -10000.0
+          y: -7.5
+          z: 0.0
+        }
+        point {
+          x: 10000.0
+          y: -7.5
+          z: 0.0
+        }
+      }
+      s: 0.0
+      start_position {
+        x: -10000.0
+        y: -7.5
+        z: 0.0
+      }
+      heading: 0.0
+      length: 20000.0
+    }
+  }
+  left_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -10000.0
+            y: -5.625
+            z: 0.0
+          }
+          point {
+            x: 10000.0
+            y: -5.625
+            z: 0.0
+          }
+        }
+        s: 0.0
+        start_position {
+          x: -10000.0
+          y: -5.625
+          z: 0.0
+        }
+        heading: 0.0
+        length: 20000.0
+      }
+    }
+    length: 20000.0
+    virtual: false
+    boundary_type {
+      s: 0.0
+      types: DOTTED_WHITE
+    }
+  }
+  right_boundary {
+    curve {
+      segment {
+        line_segment {
+          point {
+            x: -10000.0
+            y: -9.375
+            z: 0.0
+          }
+          point {
+            x: 10000.0
+            y: -9.375
+            z: 0.0
+          }
+        }
+        s: 0.0
+        start_position {
+          x: -10000.0
+          y: -9.375
+          z: 0.0
+        }
+        heading: 0.0
+        length: 20000.0
+      }
+    }
+    length: 20000.0
+    virtual: false
+    boundary_type {
+      s: 0.0
+      types: SOLID_WHITE
+    }
+  }
+  length: 20000.0
+  speed_limit: 27.77777777777778
+  left_neighbor_forward_lane_id {
+    id: "road_1_lane_0_-4"
+  }
+  type: CITY_DRIVING
+  turn: NO_TURN
+  left_sample {
+    s: 0.0
+    width: 1.875
+  }
+  left_sample {
+    s: 20000.0
+    width: 1.875
+  }
+  right_sample {
+    s: 0.0
+    width: 1.875
+  }
+  right_sample {
+    s: 20000.0
+    width: 1.875
+  }
+  direction: FORWARD
+  left_road_sample {
+    s: 0.0
+    width: 16.875
+  }
+  left_road_sample {
+    s: 20000.0
+    width: 16.875
+  }
+  right_road_sample {
+    s: 0.0
+    width: 1.875
+  }
+  right_road_sample {
+    s: 20000.0
+    width: 1.875
+  }
+}
+road {
+  id {
+    id: "road_1"
+  }
+  section {
+    id {
+      id: "0"
+    }
+    lane_id {
+      id: "road_1_lane_0_-1"
+    }
+    lane_id {
+      id: "road_1_lane_0_-2"
+    }
+    lane_id {
+      id: "road_1_lane_0_-3"
+    }
+    lane_id {
+      id: "road_1_lane_0_-4"
+    }
+    lane_id {
+      id: "road_1_lane_0_-5"
+    }
+    boundary {
+      outer_polygon {
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: -10000.0
+                  y: 9.375
+                  z: 0.0
+                }
+                point {
+                  x: 10000.0
+                  y: 9.375
+                  z: 0.0
+                }
+              }
+              s: 0.0
+              start_position {
+                x: -10000.0
+                y: 9.375
+                z: 0.0
+              }
+              heading: 0.0
+              length: 20000.0
+            }
+          }
+          type: LEFT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 10000.0
+                  y: 9.375
+                  z: 0.0
+                }
+                point {
+                  x: 10000.0
+                  y: -9.375
+                  z: 0.0
+                }
+              }
+              s: 0.0
+              start_position {
+                x: 10000.0
+                y: 9.375
+                z: 0.0
+              }
+              heading: -1.5707963267948966
+              length: 18.75
+            }
+          }
+          type: NORMAL
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: 10000.0
+                  y: -9.375
+                  z: 0.0
+                }
+                point {
+                  x: -10000.0
+                  y: -9.375
+                  z: 0.0
+                }
+              }
+              s: 0.0
+              start_position {
+                x: 10000.0
+                y: -9.375
+                z: 0.0
+              }
+              heading: 3.141592653589793
+              length: 20000.0
+            }
+          }
+          type: RIGHT_BOUNDARY
+        }
+        edge {
+          curve {
+            segment {
+              line_segment {
+                point {
+                  x: -10000.0
+                  y: -9.375
+                  z: 0.0
+                }
+                point {
+                  x: -10000.0
+                  y: 9.375
+                  z: 0.0
+                }
+              }
+              s: 0.0
+              start_position {
+                x: -10000.0
+                y: -9.375
+                z: 0.0
+              }
+              heading: 1.5707963267948966
+              length: 18.75
+            }
+          }
+          type: NORMAL
+        }
+      }
+    }
+  }
+  type: HIGHWAY
+}

@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=61,<68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apollo-highway-generator"
+version = "0.2.0"
+description = "Generate a shared road definition for CARLA and future Apollo HD Map export"
+requires-python = ">=3.7"
+

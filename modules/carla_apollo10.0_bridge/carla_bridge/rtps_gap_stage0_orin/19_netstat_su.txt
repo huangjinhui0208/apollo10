@@ -1,0 +1,30 @@
+IcmpMsg:
+    InType0: 6
+    InType3: 13553
+    InType8: 165728
+    InType11: 578
+    OutType0: 165728
+    OutType3: 13649
+    OutType8: 86
+Udp:
+    22837610 packets received
+    23047 packets to unknown port received
+    1476550 packet receive errors
+    16851353 packets sent
+    1476550 receive buffer errors
+    0 send buffer errors
+    IgnoredMulti: 3278
+UdpLite:
+IpExt:
+    InNoRoutes: 5
+    InMcastPkts: 398891
+    OutMcastPkts: 328337
+    InBcastPkts: 2330
+    OutBcastPkts: 1
+    InOctets: 65551567153
+    OutOctets: 632475711363
+    InMcastOctets: 107500697
+    OutMcastOctets: 93983411
+    InBcastOctets: 193499
+    OutBcastOctets: 65
+    InNoECTPkts: 123078578

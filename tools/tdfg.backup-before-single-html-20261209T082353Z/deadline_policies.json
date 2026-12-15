@@ -1,0 +1,11 @@
+{
+  "policies": {
+    "prediction_next_real_fusion_v1": true,
+    "perception_stage_next_ready_proxy_v1": true,
+    "perception_next_p1_proxy_v1": true,
+    "planning_next_real_prediction_v1": true,
+    "proc_stage_next_ready_proxy_v1": true,
+    "control_callback_10ms_v1": true
+  },
+  "node_budgets": []
+}

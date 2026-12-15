@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OpenDRIVE>
+  <header revMajor="1" revMinor="4" name="Straight" version="1.00" north="9.375" south="-9.375" west="-10000.0" east="10000.0">
+    <geoReference>+proj=merc +lat_0=0 +lon_0=3 +x_0=0 +y_0=0 +R=6378137 +units=m +no_defs</geoReference>
+  </header>
+  <road id="1" name="Straight" length="20000.0" junction="-1">
+    <link/>
+    <type s="0" type="motorway">
+      <speed max="100" unit="km/h"/>
+    </type>
+    <planView>
+      <geometry s="0" x="-10000.0" y="9.375" hdg="0" length="20000.0">
+        <line/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0" a="0" b="0" c="0" d="0"/>
+    </elevationProfile>
+    <lanes>
+      <laneSection s="0">
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" material="standard" width="0.12" laneChange="none"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <successor id="-1"/>
+            </link>
+            <width sOffset="0" a="3.75" b="0" c="0" d="0"/>
+            <roadMark sOffset="0" type="broken" weight="standard" color="white" material="standard" width="0.12" laneChange="both"/>
+          </lane>
+          <lane id="-2" type="driving" level="false">
+            <link>
+              <successor id="-2"/>
+            </link>
+            <width sOffset="0" a="3.75" b="0" c="0" d="0"/>
+            <roadMark sOffset="0" type="broken" weight="standard" color="white" material="standard" width="0.12" laneChange="both"/>
+          </lane>
+          <lane id="-3" type="driving" level="false">
+            <link>
+              <successor id="-3"/>
+            </link>
+            <width sOffset="0" a="3.75" b="0" c="0" d="0"/>
+            <roadMark sOffset="0" type="broken" weight="standard" color="white" material="standard" width="0.12" laneChange="both"/>
+          </lane>
+          <lane id="-4" type="driving" level="false">
+            <link>
+              <successor id="-4"/>
+            </link>
+            <width sOffset="0" a="3.75" b="0" c="0" d="0"/>
+            <roadMark sOffset="0" type="broken" weight="standard" color="white" material="standard" width="0.12" laneChange="both"/>
+          </lane>
+          <lane id="-5" type="driving" level="false">
+            <link>
+              <successor id="-5"/>
+            </link>
+            <width sOffset="0" a="3.75" b="0" c="0" d="0"/>
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" material="standard" width="0.12" laneChange="none"/>
+          </lane>
+        </right>
+      </laneSection>
+      <laneSection s="19995.0">
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" material="standard" width="0.12" laneChange="none"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1"/>
+            </link>
+            <width sOffset="0" a="3.75" b="0" c="0" d="0"/>
+            <roadMark sOffset="0" type="broken" weight="standard" color="white" material="standard" width="0.12" laneChange="both"/>
+          </lane>
+          <lane id="-2" type="driving" level="false">
+            <link>
+              <predecessor id="-2"/>
+            </link>
+            <width sOffset="0" a="3.75" b="0" c="0" d="0"/>
+            <roadMark sOffset="0" type="broken" weight="standard" color="white" material="standard" width="0.12" laneChange="both"/>
+          </lane>
+          <lane id="-3" type="driving" level="false">
+            <link>
+              <predecessor id="-3"/>
+            </link>
+            <width sOffset="0" a="3.75" b="0" c="0" d="0"/>
+            <roadMark sOffset="0" type="broken" weight="standard" color="white" material="standard" width="0.12" laneChange="both"/>
+          </lane>
+          <lane id="-4" type="driving" level="false">
+            <link>
+              <predecessor id="-4"/>
+            </link>
+            <width sOffset="0" a="3.75" b="0" c="0" d="0"/>
+            <roadMark sOffset="0" type="broken" weight="standard" color="white" material="standard" width="0.12" laneChange="both"/>
+          </lane>
+          <lane id="-5" type="driving" level="false">
+            <link>
+              <predecessor id="-5"/>
+            </link>
+            <width sOffset="0" a="3.75" b="0" c="0" d="0"/>
+            <roadMark sOffset="0" type="solid" weight="standard" color="white" material="standard" width="0.12" laneChange="none"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+</OpenDRIVE>

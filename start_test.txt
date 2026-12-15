@@ -1,0 +1,12 @@
+pkill -f mainboard
+sleep 2
+
+
+cyber_launch start modules/localization/launch/localization.launch & LOCALIZATION_PID=$!
+sleep 3
+
+cyber_launch start modules/transform/launch/static_transform.launch &
+sleep 3
+
+cyber_launch start modules/perception/launch/perception_all.launch &
+echo "All modules started."

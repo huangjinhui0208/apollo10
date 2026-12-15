@@ -1,0 +1,8 @@
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+dummy0           DOWN           
+eth0             UP             10.0.0.20/24 fe80::7b35:385f:da05:2216/64 
+wlan0            UP             192.168.0.30/23 2408:8352:406:d0f0:88f7:38a3:f351:c5dc/64 2408:8352:406:d0f0:2eb5:6c03:4876:21a5/64 2408:8352:406:d0f0:9385:f5c3:18ff:3abd/64 fe80::208f:b6cd:7a1d:1baf/64 
+l4tbr0           DOWN           
+rndis0           DOWN           
+usb0             DOWN           
+docker0          DOWN           172.17.0.1/16 

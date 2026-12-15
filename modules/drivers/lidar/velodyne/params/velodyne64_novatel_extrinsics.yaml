@@ -1,0 +1,21 @@
+# proj: +proj=utm +zone=50 +ellps=WGS84
+# scale:1.11177
+# (XXX) Manually adjusted
+header:
+  stamp:
+    secs: 1422601952
+    nsecs: 288805456
+  seq: 0
+  frame_id: novatel
+transform:
+  translation:
+    x: 0.0
+    y: 0.0
+    z: 2.4
+  rotation:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    w: 1.0
+child_frame_id: velodyne64
+

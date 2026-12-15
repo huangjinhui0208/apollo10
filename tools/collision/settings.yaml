@@ -1,0 +1,20 @@
+carla:
+  host: '172.17.0.1'
+  port: 2000
+  timeout: 30
+  passive: False
+  synchronous_mode: True
+  synchronous_mode_wait_for_vehicle_control_command: False
+  fixed_delta_seconds: 0.5
+  register_all_sensors: True
+  town: 'Town04'
+  ego_vehicle:
+    role_name: ["hero", "ego_vehicle"]
+  enable_collision_logger: True
+  collision_log_dir: "/apollo/data/collision_log"
+  collision_log_jsonl: "carla_collision_events_{wall_time_iso}.jsonl"
+  collision_log_csv: ""
+  collision_publish_cyber: True
+  collision_topic: "/apollo/carla/collision"
+  collision_min_impulse: 0.0
+  dedup_same_frame_same_other_actor: False

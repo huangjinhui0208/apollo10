@@ -1,0 +1,12 @@
+landmark {
+  name: "Straight road end"
+  waypoint {
+    id: "road_1_lane_0_-3"
+    s: 19900.0
+    pose {
+      x: 9900.0
+      y: 0.0
+      z: 0.0
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "deployed_at": "2026-12-09T08:23:53.056279+00:00",
+  "target": "/media/ssd/apollo10/tools/tdfg",
+  "backup": "/media/ssd/apollo10/tools/tdfg.backup-before-single-html-20261209T082353Z",
+  "verified_files": 35,
+  "output_layout": "<data>/tdfg/tdfg.html",
+  "bundle_sha256": "2c4b9d99cb381def4a1f0eca3c491b240ffb43eaa1b33526e5cb6512aab3f092",
+  "python38_cli_tests": 14
+}

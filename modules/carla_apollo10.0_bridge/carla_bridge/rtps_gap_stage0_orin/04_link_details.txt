@@ -1,0 +1,2 @@
+3: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP mode DEFAULT group default qlen 1000
+    link/ether 4c:bb:47:a5:29:03 brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 68 maxmtu 16383 addrgenmode none numtxqueues 10 numrxqueues 10 gso_max_size 65536 gso_max_segs 65535 

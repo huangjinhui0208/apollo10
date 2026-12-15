@@ -1,0 +1,269 @@
+hdmap_version: "1"
+hdmap_district: ""
+node {
+  lane_id: "road_1_lane_0_-1"
+  length: 20000
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 20000
+    }
+  }
+  cost: 7746.2765248860042
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -10000
+          y: 7.5
+          z: 0
+        }
+        point {
+          x: 10000
+          y: 7.5
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: -10000
+        y: 7.5
+        z: 0
+      }
+      heading: 0
+      length: 20000
+    }
+  }
+  is_virtual: false
+  road_id: "road_1"
+}
+node {
+  lane_id: "road_1_lane_0_-2"
+  length: 20000
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 20000
+    }
+  }
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 20000
+    }
+  }
+  cost: 7746.2765248860042
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -10000
+          y: 3.75
+          z: 0
+        }
+        point {
+          x: 10000
+          y: 3.75
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: -10000
+        y: 3.75
+        z: 0
+      }
+      heading: 0
+      length: 20000
+    }
+  }
+  is_virtual: false
+  road_id: "road_1"
+}
+node {
+  lane_id: "road_1_lane_0_-3"
+  length: 20000
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 20000
+    }
+  }
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 20000
+    }
+  }
+  cost: 7746.2765248860042
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -10000
+          y: 0
+          z: 0
+        }
+        point {
+          x: 10000
+          y: 0
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: -10000
+        y: 0
+        z: 0
+      }
+      heading: 0
+      length: 20000
+    }
+  }
+  is_virtual: false
+  road_id: "road_1"
+}
+node {
+  lane_id: "road_1_lane_0_-4"
+  length: 20000
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 20000
+    }
+  }
+  right_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 20000
+    }
+  }
+  cost: 7746.2765248860042
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -10000
+          y: -3.75
+          z: 0
+        }
+        point {
+          x: 10000
+          y: -3.75
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: -10000
+        y: -3.75
+        z: 0
+      }
+      heading: 0
+      length: 20000
+    }
+  }
+  is_virtual: false
+  road_id: "road_1"
+}
+node {
+  lane_id: "road_1_lane_0_-5"
+  length: 20000
+  left_out {
+    start {
+      s: 0
+    }
+    end {
+      s: 20000
+    }
+  }
+  cost: 7746.2765248860042
+  central_curve {
+    segment {
+      line_segment {
+        point {
+          x: -10000
+          y: -7.5
+          z: 0
+        }
+        point {
+          x: 10000
+          y: -7.5
+          z: 0
+        }
+      }
+      s: 0
+      start_position {
+        x: -10000
+        y: -7.5
+        z: 0
+      }
+      heading: 0
+      length: 20000
+    }
+  }
+  is_virtual: false
+  road_id: "road_1"
+}
+edge {
+  from_lane_id: "road_1_lane_0_-1"
+  to_lane_id: "road_1_lane_0_-2"
+  cost: 500
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "road_1_lane_0_-2"
+  to_lane_id: "road_1_lane_0_-1"
+  cost: 500
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "road_1_lane_0_-2"
+  to_lane_id: "road_1_lane_0_-3"
+  cost: 500
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "road_1_lane_0_-3"
+  to_lane_id: "road_1_lane_0_-2"
+  cost: 500
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "road_1_lane_0_-3"
+  to_lane_id: "road_1_lane_0_-4"
+  cost: 500
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "road_1_lane_0_-4"
+  to_lane_id: "road_1_lane_0_-3"
+  cost: 500
+  direction_type: LEFT
+}
+edge {
+  from_lane_id: "road_1_lane_0_-4"
+  to_lane_id: "road_1_lane_0_-5"
+  cost: 500
+  direction_type: RIGHT
+}
+edge {
+  from_lane_id: "road_1_lane_0_-5"
+  to_lane_id: "road_1_lane_0_-4"
+  cost: 500
+  direction_type: LEFT
+}

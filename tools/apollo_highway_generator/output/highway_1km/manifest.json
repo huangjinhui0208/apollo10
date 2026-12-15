@@ -1,0 +1,40 @@
+{
+  "apollo_base_map_status": "passed",
+  "apollo_map_sha256": {
+    "base_map.bin": "99757e16974ba13bd438f24bf1e0ab27182cafbb7c1251c05cde363ec5bf5b22",
+    "routing_map.bin": "6a7f63f2a84b80a5ae90e05518f50dff6d778827c4815336d0648b3a3cd0a1da",
+    "sim_map.bin": "f9dd8043f7613cae9d5b257839e727026aac3df93be38ee5b6332b1371b87f1a"
+  },
+  "apollo_routing_map_status": "graph_passed",
+  "apollo_sim_map_status": "passed",
+  "apollo_validation_report": "apollo_validation_report.json",
+  "carla_runtime_status": "not_run",
+  "config_sha256": "8d0f698b7e6989baf6ea34d874ad80df00ad84109723d7120e85e6b1ce1117d6",
+  "coordinate_frame": "local_cartesian",
+  "generated_at_utc": "2026-12-08T10:10:17.562388+00:00",
+  "generator_version": "0.2.0",
+  "geo_reference": null,
+  "lane_count": 3,
+  "lane_mapping": {
+    "L1": -1,
+    "L2": -2,
+    "L3": -3
+  },
+  "lane_width_m": 3.75,
+  "map_name": "ApolloHighway_1km",
+  "opendrive_version": "1.4",
+  "road_end_xyz_m": [
+    1000.0,
+    0.0,
+    0.0
+  ],
+  "road_id": 1,
+  "road_length_m": 1000.0,
+  "road_start_xyz_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "validation_status": "offline_passed",
+  "xodr_sha256": "6f168ef741387f36c6defba7b3d7887a46bc249f7542d7fbdc0810136e8f28a0"
+}

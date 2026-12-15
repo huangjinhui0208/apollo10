@@ -1,0 +1,216 @@
+{
+  "source_dir": "D:\\data\\reusable_scripts\\tdfg",
+  "files": [
+    {
+      "path": "build_runtime_tdfg_dashboard.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\build_runtime_tdfg_dashboard.py",
+      "sha256": "456cab3faf0dd2de8174f0d3ff57decb174ef5e6a60a2801d53d9adf4c5a71f5",
+      "size_bytes": 70999
+    },
+    {
+      "path": "dashboard_content/dashboard/dashboard.css",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\dashboard_content\\dashboard\\dashboard.css",
+      "sha256": "9bd59fb7193ad3f23d9f5555ef8861b177ba4717a5275c22c4fff9be23d757bd",
+      "size_bytes": 12556
+    },
+    {
+      "path": "dashboard_content/dashboard/DashboardContent.jsx",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\dashboard_content\\dashboard\\DashboardContent.jsx",
+      "sha256": "802df9b54d66d568d29042dc738ffa87493d73c4cf82ebe9d664fed2a5d11490",
+      "size_bytes": 31929
+    },
+    {
+      "path": "dashboard_content/dashboard/decodeFrame.mjs",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\dashboard_content\\dashboard\\decodeFrame.mjs",
+      "sha256": "e0289756949ff4c758e5aa0586fbe1734229c5731414ac6308e4aaa2048ada97",
+      "size_bytes": 2480
+    },
+    {
+      "path": "dashboard_content/dashboard/procFlow.mjs",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\dashboard_content\\dashboard\\procFlow.mjs",
+      "sha256": "688801ce8d8384908741c5f3c2d0f58ff9eaef3807bc79e2778fe4ffd413e9da",
+      "size_bytes": 5244
+    },
+    {
+      "path": "dashboard_content/dashboard/recordBusiness.css",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\dashboard_content\\dashboard\\recordBusiness.css",
+      "sha256": "735866911df8a051d586ac30407de852aca849b3ad21c032403776651f755473",
+      "size_bytes": 9516
+    },
+    {
+      "path": "dashboard_content/dashboard/RecordBusinessPanel.jsx",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\dashboard_content\\dashboard\\RecordBusinessPanel.jsx",
+      "sha256": "1bd08889f5a53bd7296433b398f4ca3d7b4662facd9cf7f23c2e31b52b158e2e",
+      "size_bytes": 33523
+    },
+    {
+      "path": "dashboard_content/dashboard/sceneGeometry.mjs",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\dashboard_content\\dashboard\\sceneGeometry.mjs",
+      "sha256": "e2e09564abbe1d426b819cebe305b18b198a234e794cb7bec9bbdd81d7a0c857",
+      "size_bytes": 1995
+    },
+    {
+      "path": "dashboard_template.html",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\dashboard_template.html",
+      "sha256": "79461af97e46e3d0d882633400cb6cc5217456cafe56516b079543f914942707",
+      "size_bytes": 2994035
+    },
+    {
+      "path": "dashboard_template_manifest.json",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\dashboard_template_manifest.json",
+      "sha256": "71a41065eb89a518e7321fb57fd9f2cafd617190b7f3c2ae71e33f1988be912c",
+      "size_bytes": 2098
+    },
+    {
+      "path": "deadline_policies.json",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\deadline_policies.json",
+      "sha256": "fc88379e4d65fb371cd8597660f13a47d107d60591c73593a2a12ef7f7e5ab16",
+      "size_bytes": 319
+    },
+    {
+      "path": "extract_lane_map.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\extract_lane_map.py",
+      "sha256": "6ba6033693582d6e4797d7e9cd3e64bdeef1415d81e66b2cd9f3d8e8d9a986f2",
+      "size_bytes": 6170
+    },
+    {
+      "path": "freeze_dashboard_template.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\freeze_dashboard_template.py",
+      "sha256": "0a40c3790d3abc9cb9ec5d738b5962c9e6d89c7191834cde7ed43baec08ea6da",
+      "size_bytes": 8166
+    },
+    {
+      "path": "generate_tdfg.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\generate_tdfg.py",
+      "sha256": "02de029cde1246137cf7531cfeab9db7ef43dff3872b00dc12ec4b3f34cd9ad9",
+      "size_bytes": 8329
+    },
+    {
+      "path": "portable_html.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\portable_html.py",
+      "sha256": "70c253379b53f60b146c85af53d5cc3b12c467af6d4701070516f24606b2b503",
+      "size_bytes": 5897
+    },
+    {
+      "path": "prepare_record_inputs.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\prepare_record_inputs.py",
+      "sha256": "4daff07540ec5016596668129da028323b3a03bb0c9955c45e5aec030702db79",
+      "size_bytes": 24907
+    },
+    {
+      "path": "prepare_runtime_tdfg_run.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\prepare_runtime_tdfg_run.py",
+      "sha256": "499b7f524b9a047008807e79ef771e71e5a78907b7601486ad79ff6b6b3fec77",
+      "size_bytes": 8361
+    },
+    {
+      "path": "prepare_source_clock.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\prepare_source_clock.py",
+      "sha256": "90bfe50bfb5ec1ea87aa1fdcd2d7ca8fb6966f4fec580c30ad80eeb4583d98dc",
+      "size_bytes": 15015
+    },
+    {
+      "path": "README.md",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\README.md",
+      "sha256": "a6caa831247237b3f02b911b2dc2617b6223c8e7ba681bd457985964d6627738",
+      "size_bytes": 22107
+    },
+    {
+      "path": "record_business.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\record_business.py",
+      "sha256": "73daa7b772916985273b386de07339533d0dd597939be278cce52c27ce80cecc",
+      "size_bytes": 24977
+    },
+    {
+      "path": "render_dashboard.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\render_dashboard.py",
+      "sha256": "dbcc43d3e81c8cff5ba92dfdf803c8d36bc77fd6a9748dbc86643337c4da75aa",
+      "size_bytes": 12527
+    },
+    {
+      "path": "runtime_compat.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\runtime_compat.py",
+      "sha256": "d863056cef3b8b95f58c9b6c800ab45a0f5852473561e9029f164b6b1d3494e8",
+      "size_bytes": 652
+    },
+    {
+      "path": "source_clock.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\source_clock.py",
+      "sha256": "16014fa26620d403ed3b95e853408cf9833df6f31adb2eaefe99dbc9caf1163b",
+      "size_bytes": 9655
+    },
+    {
+      "path": "test_generate_tdfg.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_generate_tdfg.py",
+      "sha256": "ddef71d1f5655549ba85515e69e7fa8cb30247a91e48cdb515a6bd90c5975257",
+      "size_bytes": 9504
+    },
+    {
+      "path": "test_main_flow_deadlines.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_main_flow_deadlines.py",
+      "sha256": "862aae3a0ca95cf1888e796773a114c5a93f5011e36ebb98a0c1e134e536f557",
+      "size_bytes": 3293
+    },
+    {
+      "path": "test_portable_html.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_portable_html.py",
+      "sha256": "5d346fd04c06144c217c92493cc66fcb4139d2a74d11f0de35f96c56da365915",
+      "size_bytes": 5608
+    },
+    {
+      "path": "test_prepare_record_inputs.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_prepare_record_inputs.py",
+      "sha256": "aa033c73d7dab2f153fd52b3c087edfe41c6082ab9e48c1e8afc69a192a6d32f",
+      "size_bytes": 16190
+    },
+    {
+      "path": "test_prepare_runtime_tdfg_run.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_prepare_runtime_tdfg_run.py",
+      "sha256": "cd4177bceb9a87ee68120243f02d859886b63880187bb335800ebf572c10539c",
+      "size_bytes": 4855
+    },
+    {
+      "path": "test_prepare_source_clock.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_prepare_source_clock.py",
+      "sha256": "467a5d9b95c4f54ec674882199ce2e5eb371edd9910d59a14bfef0bad7848d36",
+      "size_bytes": 8202
+    },
+    {
+      "path": "test_proc_flow.mjs",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_proc_flow.mjs",
+      "sha256": "1f278ccc279e5ffb049f2af65c67bc35eb975cb890d59bc404ff785e521ec7ae",
+      "size_bytes": 6208
+    },
+    {
+      "path": "test_record_scene_matching.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_record_scene_matching.py",
+      "sha256": "85f311c955f49b764564f1fb60e2640dcf2cbf362aec93691438540e67dda3ed",
+      "size_bytes": 8981
+    },
+    {
+      "path": "test_runtime_compat.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_runtime_compat.py",
+      "sha256": "64fd72e02bce27da131dd2d2adf0300ee2cf20851ed7ed16bbc886884f9617fc",
+      "size_bytes": 2179
+    },
+    {
+      "path": "test_runtime_tdfg_dashboard.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_runtime_tdfg_dashboard.py",
+      "sha256": "04416eadb6886e68ea40fd389d5deeeef394862c48292336ed3aee148c584a8a",
+      "size_bytes": 27640
+    },
+    {
+      "path": "test_scene_geometry.mjs",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_scene_geometry.mjs",
+      "sha256": "607e6fef20afb8eeddf01af575046f390582330ef341a45e77761c2c4503f06c",
+      "size_bytes": 4511
+    },
+    {
+      "path": "test_source_clock.py",
+      "source_path": "D:\\data\\reusable_scripts\\tdfg\\test_source_clock.py",
+      "sha256": "6113539e292919b78c993ca2e42475627085e29c9c60226e40b70ebefd79d463",
+      "size_bytes": 10792
+    }
+  ],
+  "change_scope": "Single final tdfg/tdfg.html; private .tdfg_work analysis/build; preserve legacy output backup; Python 3.8 portable renderer and unchanged frontend."
+}

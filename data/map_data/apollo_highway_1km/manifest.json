@@ -1,0 +1,34 @@
+{
+  "apollo_base_map_status": "generated",
+  "apollo_routing_map_status": "not_run",
+  "apollo_sim_map_status": "not_run",
+  "carla_runtime_status": "not_run",
+  "config_sha256": "8d0f698b7e6989baf6ea34d874ad80df00ad84109723d7120e85e6b1ce1117d6",
+  "coordinate_frame": "local_cartesian",
+  "generated_at_utc": "2026-12-08T10:03:23.494486+00:00",
+  "generator_version": "0.1.0",
+  "geo_reference": null,
+  "lane_count": 3,
+  "lane_mapping": {
+    "L1": -1,
+    "L2": -2,
+    "L3": -3
+  },
+  "lane_width_m": 3.75,
+  "map_name": "ApolloHighway_1km",
+  "opendrive_version": "1.4",
+  "road_end_xyz_m": [
+    1000.0,
+    0.0,
+    0.0
+  ],
+  "road_id": 1,
+  "road_length_m": 1000.0,
+  "road_start_xyz_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "validation_status": "offline_passed",
+  "xodr_sha256": "6f168ef741387f36c6defba7b3d7887a46bc249f7542d7fbdc0810136e8f28a0"
+}

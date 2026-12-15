@@ -1,0 +1,8 @@
+/modules/perception/common/inference/inference_test_data/migraphx/lane_detector/darkSCNN/deploy.caffemodel filter=lfs diff=lfs merge=lfs -text
+/modules/perception/common/inference/inference_test_data/migraphx/lane_detector/darkSCNN/softmax_bc4_gd filter=lfs diff=lfs merge=lfs -text
+/modules/perception/common/inference/inference_test_data/migraphx/lane_detector/denseline/deploy.caffemodel filter=lfs diff=lfs merge=lfs -text
+/modules/perception/data/models/apollo_bevnet_onnx/apollo_bevnet.onnx filter=lfs diff=lfs merge=lfs -text
+/modules/perception/data/models/yolox3d_onnx/yolo_onnx_model_3d.onnx filter=lfs diff=lfs merge=lfs -text
+/modules/perception/data/models/yolox3d_onnx/yolo_libtorch_model_3d.pth filter=lfs diff=lfs merge=lfs -text
+/modules/perception/data/models/smoke_torch/smoke_libtorch_model.pth filter=lfs diff=lfs merge=lfs -text
+/modules/prediction/data/junction_map_vehicle_model.pt filter=lfs diff=lfs merge=lfs -text

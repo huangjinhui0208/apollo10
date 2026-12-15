@@ -1,0 +1,54 @@
+1744621 mainboard -d modules/task_manager/dag/task_manager.dag
+1772618 mainboard -d modules/prediction/dag/prediction.dag
+1772638 mainboard -d modules/control/control_component/dag/control.dag
+1801562 mainboard -d modules/task_manager/dag/task_manager.dag
+1801568 mainboard -d modules/prediction/dag/prediction.dag
+1801574 mainboard -d modules/control/control_component/dag/control.dag
+1828554 mainboard -d modules/task_manager/dag/task_manager.dag
+1828561 mainboard -d modules/prediction/dag/prediction.dag
+1842788 mainboard -d modules/task_manager/dag/task_manager.dag
+1842798 mainboard -d modules/planning/planning_component/dag/planning.dag -d modules/external_command/process_component/dag/external_command_process.dag
+1857581 mainboard -d modules/task_manager/dag/task_manager.dag
+1857587 mainboard -d modules/prediction/dag/prediction.dag
+1875114 mainboard -d modules/transform/dag/static_transform.dag
+1875122 mainboard -d modules/prediction/dag/prediction.dag
+1914561 mainboard -d modules/transform/dag/static_transform.dag
+1924749 mainboard -d modules/transform/dag/static_transform.dag
+1924751 mainboard -d modules/task_manager/dag/task_manager.dag
+1973189 /bin/bash -ic export CYBER_IP=10.0.0.20; export CYBER_LOCALHOSTNAME=orin-dev-docker; cyber_launch start modules/monitor/launch/monitor.launch
+1973241 python3 /opt/apollo/neo/bin/cyber_launch start modules/monitor/launch/monitor.launch
+1973242 mainboard -d modules/monitor/dag/monitor.dag -p monitor -s CYBER_DEFAULT
+1974940 mainboard -d modules/task_manager/dag/task_manager.dag
+1974949 mainboard -d modules/prediction/dag/prediction.dag
+2141759 mainboard -d modules/task_manager/dag/task_manager.dag
+2141765 mainboard -d modules/prediction/dag/prediction.dag
+2162210 mainboard -d modules/task_manager/dag/task_manager.dag
+2184380 mainboard -d modules/prediction/dag/prediction.dag
+2200600 mainboard -d modules/transform/dag/static_transform.dag
+2200608 mainboard -d modules/prediction/dag/prediction.dag
+2200618 mainboard -d modules/control/control_component/dag/control.dag
+2210328 mainboard -d modules/prediction/dag/prediction.dag
+2228433 mainboard -d modules/prediction/dag/prediction.dag
+2242669 /bin/bash -ic export CYBER_IP=10.0.0.20; export CYBER_LOCALHOSTNAME=orin-dev-docker; cyber_launch start modules/monitor/launch/monitor.launch
+2242685 python3 /opt/apollo/neo/bin/cyber_launch start modules/monitor/launch/monitor.launch
+2242696 mainboard -d modules/monitor/dag/monitor.dag -p monitor -s CYBER_DEFAULT
+2244404 mainboard -d modules/task_manager/dag/task_manager.dag
+2257458 mainboard -d modules/task_manager/dag/task_manager.dag
+2257464 mainboard -d modules/prediction/dag/prediction.dag
+2497100 mainboard -d modules/control/control_component/dag/control.dag
+2502548 bash /tmp/_aem_exec.sh apollo10_dev export CYBER_IP=10.0.0.20; export CYBER_LOCALHOSTNAME=orin-dev-docker; cyber_launch start modules/monitor/launch/monitor.launch
+2502550 docker exec -u nividia -e APOLLO_ENV_ARGS= -e APOLLO_ENV_BACKEND=docker -e APOLLO_ENV_CONTAINER_GID=1001 -e APOLLO_ENV_CONTAINER_GROUP=nividia -e APOLLO_ENV_CONTAINER_NAME=apollo_neo_dev_apollo10_dev -e APOLLO_ENV_CONTAINER_PREFIX=apollo_neo_dev_ -e APOLLO_ENV_CONTAINER_REPO_ARM=registry.baidubce.com/apollo/apollo-env-arm -e APOLLO_ENV_CONTAINER_REPO_X86=registry.baidubce.com/apollo/apollo-env-gpu -e APOLLO_ENV_CONTAINER_SHELL=/bin/bash -e APOLLO_ENV_CONTAINER_TAG_ARM=10.0-u20 -e APOLLO_ENV_CONTAINER_TAG_X86=10.0-u22 -e APOLLO_ENV_CONTAINER_UID=1001 -e APOLLO_ENV_CONTAINER_USER=nividia -e APOLLO_ENV_CROSS_PLATFORM= -e APOLLO_ENV_HOME=/home/nividia/.aem/envs/apollo10_dev -e APOLLO_ENV_MOUNTS=/media/ssd/apollo10/records:/home/nividia/.apollo/resources/records -e APOLLO_ENV_NAME=apollo10_dev -e APOLLO_ENV_ROOT=/home/nividia/.aem/envs/apollo10_dev/envroot -e APOLLO_ENV_USE_GPU_HOST=1 -e APOLLO_ENV_WORKROOT=/apollo_workspace -e APOLLO_ENV_WORKSPACE=/media/ssd/apollo10 -e DOCKER_USER=nividia -e HISTFILE=/apollo_workspace/.cache/.bash_history -w /apollo_workspace apollo_neo_dev_apollo10_dev /bin/bash -ic export CYBER_IP=10.0.0.20; export CYBER_LOCALHOSTNAME=orin-dev-docker; cyber_launch start modules/monitor/launch/monitor.launch
+2502580 /bin/bash -ic export CYBER_IP=10.0.0.20; export CYBER_LOCALHOSTNAME=orin-dev-docker; cyber_launch start modules/monitor/launch/monitor.launch
+2502636 python3 /opt/apollo/neo/bin/cyber_launch start modules/monitor/launch/monitor.launch
+2502643 mainboard -d modules/monitor/dag/monitor.dag -p monitor -s CYBER_DEFAULT
+2502738 python3 /opt/apollo/neo/bin/cyber_launch start /apollo/modules/dreamview_plus/launch/dreamview_plus.launch
+2502739 dreamview_plus --flagfile=modules/dreamview_plus/conf/dreamview.conf
+2503752 mainboard -d modules/transform/dag/static_transform.dag
+2503754 mainboard -d modules/task_manager/dag/task_manager.dag
+2503756 mainboard -d modules/localization/dag/dag_streaming_rtk_localization.dag
+2503758 python3 /opt/apollo/neo/bin/cyber_launch start modules/perception/launch/perception_all.launch
+2503760 mainboard -d modules/prediction/dag/prediction.dag
+2503762 mainboard -d modules/guardian/dag/guardian.dag
+2503764 mainboard -d modules/planning/planning_component/dag/planning.dag -d modules/external_command/process_component/dag/external_command_process.dag
+2503769 mainboard -d modules/control/control_component/dag/control.dag
+2503779 mainboard -d modules/perception/camera_detection_multi_stage/dag/camera_detection_multi_stage_front.dag -d modules/perception/camera_location_estimation/dag/camera_location_estimation_front.dag -d modules/perception/camera_location_refinement/dag/camera_location_refinement_front.dag -d modules/perception/camera_tracking/dag/camera_tracking_front.dag -d modules/perception/camera_detection_multi_stage/dag/camera_detection_multi_stage_rear.dag -d modules/perception/camera_location_estimation/dag/camera_location_estimation_rear.dag -d modules/perception/camera_location_refinement/dag/camera_location_refinement_rear.dag -d modules/perception/camera_tracking/dag/camera_tracking_rear.dag -d modules/perception/pointcloud_preprocess/dag/pointcloud_preprocess.dag -d modules/perception/pointcloud_map_based_roi/dag/pointcloud_map_based_roi.dag -d modules/perception/pointcloud_ground_detection/dag/pointcloud_ground_detection.dag -d modules/perception/lidar_detection/dag/lidar_detection.dag -d modules/perception/lidar_detection_filter/dag/lidar_detection_filter.dag -d modules/perception/lidar_tracking/dag/lidar_tracking.dag -d modules/perception/radar_detection/dag/radar_detection_front.dag -d modules/perception/multi_sensor_fusion/dag/multi_sensor_fusion.dag -p perception -s CYBER_DEFAULT

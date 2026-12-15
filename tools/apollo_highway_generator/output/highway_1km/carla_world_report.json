@@ -1,0 +1,68 @@
+{
+  "carla_parser_status": "passed",
+  "carla_validation": {
+    "driving_road_lane_ids": [
+      [
+        1,
+        -3
+      ],
+      [
+        1,
+        -2
+      ],
+      [
+        1,
+        -1
+      ]
+    ],
+    "lanes": [
+      {
+        "carla_lane_id": -1,
+        "center_at_mid_xyz_m": [
+          500.0,
+          -3.75,
+          0.0
+        ],
+        "lane_change": "Right",
+        "lane_width_m": 3.75,
+        "logical_id": "L1",
+        "yaw_deg": -0.0
+      },
+      {
+        "carla_lane_id": -2,
+        "center_at_mid_xyz_m": [
+          500.0,
+          -0.0,
+          0.0
+        ],
+        "lane_change": "Both",
+        "lane_width_m": 3.75,
+        "logical_id": "L2",
+        "yaw_deg": -0.0
+      },
+      {
+        "carla_lane_id": -3,
+        "center_at_mid_xyz_m": [
+          500.0,
+          3.75,
+          0.0
+        ],
+        "lane_change": "Left",
+        "lane_width_m": 3.75,
+        "logical_id": "L3",
+        "yaw_deg": -0.0
+      }
+    ],
+    "map_name": "Carla/Maps/OpenDriveMap",
+    "sample_interval_m": 5.0,
+    "samples_per_lane": 201,
+    "status": "passed",
+    "world_tick_called": false
+  },
+  "carla_world_status": "loaded_and_validated",
+  "mode": "server",
+  "server_version": "0.9.15",
+  "status": "passed",
+  "xml_status": "passed",
+  "xodr_path": "/home/scb/carla0915/apollo_highway_generator_test/ApolloHighway_1km.xodr"
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "map": {
+    "name": "ApolloHighway_1km",
+    "length_m": 1000.0,
+    "road_id": 1,
+    "coordinate_frame": "local_cartesian",
+    "start_x": 0.0,
+    "center_y": 0.0,
+    "heading_rad": 0.0,
+    "elevation_m": 0.0
+  },
+  "road": {
+    "traffic_rule": "RHT",
+    "speed_limit_kph": 100.0
+  },
+  "lanes": {
+    "count": 3,
+    "width_m": 3.75,
+    "type": "driving",
+    "lane_change": "both"
+  },
+  "geometry": {
+    "type": "line",
+    "curvature": 0.0,
+    "grade": 0.0
+  },
+  "opendrive": {
+    "rev_major": 1,
+    "rev_minor": 4
+  }
+}

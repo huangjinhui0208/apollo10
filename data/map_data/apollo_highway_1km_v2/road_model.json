@@ -1,0 +1,176 @@
+{
+  "center_y_m": 0.0,
+  "coordinate_frame": "local_cartesian",
+  "elevation_m": 0.0,
+  "end_x_m": 1000.0,
+  "lanes": [
+    {
+      "center_end_xyz_m": [
+        1000.0,
+        3.75,
+        0.0
+      ],
+      "center_start_xyz_m": [
+        0.0,
+        3.75,
+        0.0
+      ],
+      "direction": "+X",
+      "inner_boundary_y_m": 5.625,
+      "inner_marking": "solid",
+      "lane_type": "driving",
+      "left_boundary_end_xyz_m": [
+        1000.0,
+        5.625,
+        0.0
+      ],
+      "left_boundary_start_xyz_m": [
+        0.0,
+        5.625,
+        0.0
+      ],
+      "left_neighbor_id": null,
+      "logical_id": "L1",
+      "opendrive_lane_id": -1,
+      "outer_boundary_y_m": 1.875,
+      "outer_marking": "broken",
+      "predecessor_id": null,
+      "right_boundary_end_xyz_m": [
+        1000.0,
+        1.875,
+        0.0
+      ],
+      "right_boundary_start_xyz_m": [
+        0.0,
+        1.875,
+        0.0
+      ],
+      "right_neighbor_id": "L2",
+      "road_id": 1,
+      "speed_limit_kph": 100.0,
+      "successor_id": null,
+      "width_m": 3.75
+    },
+    {
+      "center_end_xyz_m": [
+        1000.0,
+        0.0,
+        0.0
+      ],
+      "center_start_xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direction": "+X",
+      "inner_boundary_y_m": 1.875,
+      "inner_marking": "broken",
+      "lane_type": "driving",
+      "left_boundary_end_xyz_m": [
+        1000.0,
+        1.875,
+        0.0
+      ],
+      "left_boundary_start_xyz_m": [
+        0.0,
+        1.875,
+        0.0
+      ],
+      "left_neighbor_id": "L1",
+      "logical_id": "L2",
+      "opendrive_lane_id": -2,
+      "outer_boundary_y_m": -1.875,
+      "outer_marking": "broken",
+      "predecessor_id": null,
+      "right_boundary_end_xyz_m": [
+        1000.0,
+        -1.875,
+        0.0
+      ],
+      "right_boundary_start_xyz_m": [
+        0.0,
+        -1.875,
+        0.0
+      ],
+      "right_neighbor_id": "L3",
+      "road_id": 1,
+      "speed_limit_kph": 100.0,
+      "successor_id": null,
+      "width_m": 3.75
+    },
+    {
+      "center_end_xyz_m": [
+        1000.0,
+        -3.75,
+        0.0
+      ],
+      "center_start_xyz_m": [
+        0.0,
+        -3.75,
+        0.0
+      ],
+      "direction": "+X",
+      "inner_boundary_y_m": -1.875,
+      "inner_marking": "broken",
+      "lane_type": "driving",
+      "left_boundary_end_xyz_m": [
+        1000.0,
+        -1.875,
+        0.0
+      ],
+      "left_boundary_start_xyz_m": [
+        0.0,
+        -1.875,
+        0.0
+      ],
+      "left_neighbor_id": "L2",
+      "logical_id": "L3",
+      "opendrive_lane_id": -3,
+      "outer_boundary_y_m": -5.625,
+      "outer_marking": "solid",
+      "predecessor_id": null,
+      "right_boundary_end_xyz_m": [
+        1000.0,
+        -5.625,
+        0.0
+      ],
+      "right_boundary_start_xyz_m": [
+        0.0,
+        -5.625,
+        0.0
+      ],
+      "right_neighbor_id": null,
+      "road_id": 1,
+      "speed_limit_kph": 100.0,
+      "successor_id": null,
+      "width_m": 3.75
+    }
+  ],
+  "length_m": 1000.0,
+  "name": "ApolloHighway_1km",
+  "reference_end_xyz_m": [
+    1000.0,
+    5.625,
+    0.0
+  ],
+  "reference_start_xyz_m": [
+    0.0,
+    5.625,
+    0.0
+  ],
+  "reference_y_m": 5.625,
+  "road_center_end_xyz_m": [
+    1000.0,
+    0.0,
+    0.0
+  ],
+  "road_center_start_xyz_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "road_id": 1,
+  "speed_limit_kph": 100.0,
+  "start_x_m": 0.0,
+  "traffic_rule": "RHT"
+}

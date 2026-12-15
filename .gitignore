@@ -1,0 +1,44 @@
+# 先忽略根目录下所有内容
+/*
+
+# 放行根目录配置文件
+!.gitignore
+!.bazelrc
+!.bazelignore
+!.apollo.bazelrc
+!.clang-format
+!BUILD
+!WORKSPACE
+!apollo.sh
+!ci.yml
+
+# 放行 tools 目录（采集脚本）
+!tools/
+!tools/**
+
+# 放行 modules 目录（全部追踪）
+!modules/
+!modules/**
+ 
+# 放行 cyber 目录（全部追踪）
+!cyber/
+!cyber/**
+
+# modules 下排除编译产物和测试数据
+modules/**/*.pyc
+modules/**/__pycache__/
+modules/**/testdata/
+modules/**/test_data/
+modules/**/.cache/
+
+# scb_data 实验数据根目录（仅追踪占位文件，运行时 trace/log 不入库）
+!data/
+!data/scb_data/
+!data/scb_data/.gitkeep
+data/scb_data/*
+!data/scb_data/.gitkeep
+
+/data/scb_data/
+/records/
+/yes
+/yes.pub

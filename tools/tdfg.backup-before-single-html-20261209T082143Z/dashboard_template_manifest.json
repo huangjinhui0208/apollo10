@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "template_file": "dashboard_template.html",
+  "template_sha256": "79461af97e46e3d0d882633400cb6cc5217456cafe56516b079543f914942707",
+  "authored_files": [
+    {
+      "path": "dashboard/dashboard.css",
+      "sha256": "9bd59fb7193ad3f23d9f5555ef8861b177ba4717a5275c22c4fff9be23d757bd"
+    },
+    {
+      "path": "dashboard/DashboardContent.jsx",
+      "sha256": "802df9b54d66d568d29042dc738ffa87493d73c4cf82ebe9d664fed2a5d11490"
+    },
+    {
+      "path": "dashboard/decodeFrame.mjs",
+      "sha256": "e0289756949ff4c758e5aa0586fbe1734229c5731414ac6308e4aaa2048ada97"
+    },
+    {
+      "path": "dashboard/procFlow.mjs",
+      "sha256": "688801ce8d8384908741c5f3c2d0f58ff9eaef3807bc79e2778fe4ffd413e9da"
+    },
+    {
+      "path": "dashboard/recordBusiness.css",
+      "sha256": "735866911df8a051d586ac30407de852aca849b3ad21c032403776651f755473"
+    },
+    {
+      "path": "dashboard/RecordBusinessPanel.jsx",
+      "sha256": "1bd08889f5a53bd7296433b398f4ca3d7b4662facd9cf7f23c2e31b52b158e2e"
+    },
+    {
+      "path": "dashboard/sceneGeometry.mjs",
+      "sha256": "e2e09564abbe1d426b819cebe305b18b198a234e794cb7bec9bbdd81d7a0c857"
+    }
+  ],
+  "assets": [
+    {
+      "kind": "style",
+      "index": 0,
+      "sha256": "1c4018c20f5a38ed8af3b7bd418ebb7ab109a82f80364280ee2a831f864f3b5e",
+      "encoding": "utf8"
+    },
+    {
+      "kind": "script",
+      "index": 0,
+      "sha256": "b1771584910da746d0cf1b967a4889fee226053d841596104b457a04a2dd3d91",
+      "encoding": "decoded-base64"
+    },
+    {
+      "kind": "script",
+      "index": 1,
+      "sha256": "1eecf0efe2744b8148a9aad50d77a7dca3b230ea9c0c78f12a47fef905009930",
+      "encoding": "decoded-base64"
+    }
+  ],
+  "source_export_sha256": "619a0e6f5d887e9222882d4b812b05621711f62b882c82ccf97f92ca460d8452",
+  "snapshot_blocks_removed": 1347,
+  "source_snapshot_equal_to_reviewed_app": true,
+  "compiled_assets_unchanged": true,
+  "local_thread_removed": true,
+  "scope": "Compiled native viewer only; no source-run rows are bundled in the template"
+}

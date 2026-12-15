@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OpenDRIVE>
+  <header revMajor="1" revMinor="4" name="ApolloHighway_1km" version="1.0" north="5.625000" south="-5.625000" east="1000.000000" west="0.000000" vendor="apollo_highway_generator" />
+  <road name="ApolloHighway_1km" length="1000.000000" id="1" junction="-1">
+    <type s="0.000000" type="motorway">
+      <speed max="100.000000" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="0.000000" y="5.625000" hdg="0.000000" length="1000.000000">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.000000" c="0.000000" d="0.000000" />
+    </elevationProfile>
+    <lanes>
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0.000000" type="solid" weight="standard" color="white" width="0.120000" laneChange="none" />
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0.000000" a="3.750000" b="0.000000" c="0.000000" d="0.000000" />
+            <roadMark sOffset="0.000000" type="broken" weight="standard" color="white" width="0.120000" laneChange="both" />
+          </lane>
+          <lane id="-2" type="driving" level="false">
+            <width sOffset="0.000000" a="3.750000" b="0.000000" c="0.000000" d="0.000000" />
+            <roadMark sOffset="0.000000" type="broken" weight="standard" color="white" width="0.120000" laneChange="both" />
+          </lane>
+          <lane id="-3" type="driving" level="false">
+            <width sOffset="0.000000" a="3.750000" b="0.000000" c="0.000000" d="0.000000" />
+            <roadMark sOffset="0.000000" type="solid" weight="standard" color="white" width="0.120000" laneChange="none" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+  </road>
+</OpenDRIVE>

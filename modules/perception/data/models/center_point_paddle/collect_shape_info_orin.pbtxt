@@ -1,0 +1,5862 @@
+shape_range_info {
+  name: "_generated_var_0"
+  min_shape: 0
+  max_shape: 0
+  opt_shape: 0
+}
+shape_range_info {
+  name: "_generated_var_11"
+  min_shape: 45
+  min_shape: 7
+  max_shape: 120
+  max_shape: 7
+  opt_shape: 96
+  opt_shape: 7
+}
+shape_range_info {
+  name: "_generated_var_12"
+  min_shape: 45
+  max_shape: 120
+  opt_shape: 96
+}
+shape_range_info {
+  name: "_generated_var_13"
+  min_shape: 45
+  max_shape: 120
+  opt_shape: 96
+}
+shape_range_info {
+  name: "_generated_var_2"
+  min_shape: 9436
+  min_shape: 5
+  max_shape: 10012
+  max_shape: 5
+  opt_shape: 9796
+  opt_shape: 5
+}
+shape_range_info {
+  name: "_generated_var_4"
+  min_shape: 9436
+  min_shape: 5
+  max_shape: 10012
+  max_shape: 5
+  opt_shape: 9796
+  opt_shape: 5
+}
+shape_range_info {
+  name: "_generated_var_4_slice_0"
+  min_shape: 9436
+  min_shape: 4
+  max_shape: 10012
+  max_shape: 4
+  opt_shape: 9796
+  opt_shape: 4
+}
+shape_range_info {
+  name: "_generated_var_5"
+  min_shape: 60000
+  min_shape: 20
+  min_shape: 4
+  max_shape: 60000
+  max_shape: 20
+  max_shape: 4
+  opt_shape: 60000
+  opt_shape: 20
+  opt_shape: 4
+}
+shape_range_info {
+  name: "_generated_var_5_slice_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 4
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 4
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 4
+}
+shape_range_info {
+  name: "_generated_var_5_slice_0_slice_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 3
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 3
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 3
+}
+shape_range_info {
+  name: "_generated_var_5_slice_0_slice_1"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 3
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 3
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 3
+}
+shape_range_info {
+  name: "_generated_var_5_slice_0_slice_2"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 2
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 2
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 2
+}
+shape_range_info {
+  name: "_generated_var_5_slice_0_slice_3"
+  min_shape: 6771
+  min_shape: 20
+  max_shape: 7495
+  max_shape: 20
+  opt_shape: 6927
+  opt_shape: 20
+}
+shape_range_info {
+  name: "_generated_var_5_slice_0_slice_4"
+  min_shape: 6771
+  min_shape: 20
+  max_shape: 7495
+  max_shape: 20
+  opt_shape: 6927
+  opt_shape: 20
+}
+shape_range_info {
+  name: "_generated_var_6"
+  min_shape: 60000
+  min_shape: 3
+  max_shape: 60000
+  max_shape: 3
+  opt_shape: 60000
+  opt_shape: 3
+}
+shape_range_info {
+  name: "_generated_var_6_slice_0"
+  min_shape: 6771
+  min_shape: 3
+  max_shape: 7495
+  max_shape: 3
+  opt_shape: 6927
+  opt_shape: 3
+}
+shape_range_info {
+  name: "_generated_var_7"
+  min_shape: 60000
+  max_shape: 60000
+  opt_shape: 60000
+}
+shape_range_info {
+  name: "_generated_var_7_slice_0"
+  min_shape: 6771
+  max_shape: 7495
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "_generated_var_8"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+  min_value: 6771
+  max_value: 7495
+  opt_value: 6927
+}
+shape_range_info {
+  name: "argmax_0.tmp_0"
+  min_shape: 6771
+  min_shape: 32
+  max_shape: 7495
+  max_shape: 32
+  opt_shape: 6927
+  opt_shape: 32
+}
+shape_range_info {
+  name: "argmax_1.tmp_0"
+  min_shape: 6771
+  min_shape: 64
+  max_shape: 7495
+  max_shape: 64
+  opt_shape: 6927
+  opt_shape: 64
+}
+shape_range_info {
+  name: "argmax_2.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_0.tmp_0"
+  min_shape: 32
+  max_shape: 32
+  opt_shape: 32
+}
+shape_range_info {
+  name: "batch_norm_0.tmp_1"
+  min_shape: 32
+  max_shape: 32
+  opt_shape: 32
+}
+shape_range_info {
+  name: "batch_norm_0.tmp_2"
+  min_shape: 6771
+  min_shape: 32
+  min_shape: 20
+  max_shape: 7495
+  max_shape: 32
+  max_shape: 20
+  opt_shape: 6927
+  opt_shape: 32
+  opt_shape: 20
+}
+shape_range_info {
+  name: "batch_norm_1.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_1.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_1.tmp_2"
+  min_shape: 6771
+  min_shape: 64
+  min_shape: 20
+  max_shape: 7495
+  max_shape: 64
+  max_shape: 20
+  opt_shape: 6927
+  opt_shape: 64
+  opt_shape: 20
+}
+shape_range_info {
+  name: "batch_norm_10.tmp_0"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_10.tmp_1"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_10.tmp_2"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_11.tmp_0"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_11.tmp_1"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_11.tmp_2"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_12.tmp_0"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_12.tmp_1"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_12.tmp_2"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_13.tmp_0"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_13.tmp_1"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_13.tmp_2"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_14.tmp_0"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_14.tmp_1"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_14.tmp_2"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_15.tmp_0"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_15.tmp_1"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_15.tmp_2"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_16.tmp_0"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_16.tmp_1"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_16.tmp_2"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_17.tmp_0"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_17.tmp_1"
+  min_shape: 256
+  max_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_17.tmp_2"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_18.tmp_0"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_18.tmp_1"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_18.tmp_2"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_19.tmp_0"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_19.tmp_1"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_19.tmp_2"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_2.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_2.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_2.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_20.tmp_0"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_20.tmp_1"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_20.tmp_2"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_21.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_21.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_21.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_22.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_22.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_22.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_23.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_23.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_23.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_24.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_24.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_24.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_25.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_25.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_25.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_26.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_26.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_26.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_27.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_27.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_27.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_28.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_28.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_28.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_29.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_29.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_29.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_3.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_3.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_3.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_30.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_30.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_30.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_31.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_31.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_31.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_32.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_32.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_32.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_33.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_33.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_33.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_34.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_34.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_34.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_35.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_35.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_35.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_36.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_36.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_36.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_37.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_37.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_37.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_38.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_38.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_38.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_39.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_39.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_39.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_4.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_4.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_4.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_40.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_40.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_40.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_41.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_41.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_41.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_42.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_42.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_42.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_43.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_43.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_43.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_44.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_44.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_44.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_45.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_45.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_45.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_46.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_46.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_46.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_5.tmp_0"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_5.tmp_1"
+  min_shape: 64
+  max_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "batch_norm_5.tmp_2"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "batch_norm_6.tmp_0"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_6.tmp_1"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_6.tmp_2"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_7.tmp_0"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_7.tmp_1"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_7.tmp_2"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_8.tmp_0"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_8.tmp_1"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_8.tmp_2"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_9.tmp_0"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_9.tmp_1"
+  min_shape: 128
+  max_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "batch_norm_9.tmp_2"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "cast_0.tmp_0"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+  min_value: 0
+  max_value: 0
+  opt_value: 0
+}
+shape_range_info {
+  name: "cast_2.tmp_0"
+  min_shape: 1
+  min_shape: 6771
+  min_shape: 3
+  max_shape: 1
+  max_shape: 7495
+  max_shape: 3
+  opt_shape: 1
+  opt_shape: 6927
+  opt_shape: 3
+}
+shape_range_info {
+  name: "cast_3.tmp_0"
+  min_shape: 6771
+  min_shape: 4
+  max_shape: 7495
+  max_shape: 4
+  opt_shape: 6927
+  opt_shape: 4
+}
+shape_range_info {
+  name: "cast_3.tmp_0_slice_0"
+  min_shape: 6771
+  max_shape: 7495
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "cast_3.tmp_0_slice_1"
+  min_shape: 6771
+  max_shape: 7495
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "cast_3.tmp_0_slice_2"
+  min_shape: 6771
+  max_shape: 7495
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "cast_3.tmp_0_slice_3"
+  min_shape: 6771
+  max_shape: 7495
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "cast_4.tmp_0"
+  min_shape: 6771
+  max_shape: 7495
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "concat_0.tmp_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 9
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 9
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 9
+}
+shape_range_info {
+  name: "concat_1.tmp_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 64
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 64
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 64
+}
+shape_range_info {
+  name: "concat_2.tmp_0"
+  min_shape: 1
+  min_shape: 384
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 384
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 384
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "concat_3.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "concat_4.tmp_0"
+  min_shape: 16384
+  min_shape: 2
+  max_shape: 16384
+  max_shape: 2
+  opt_shape: 16384
+  opt_shape: 2
+}
+shape_range_info {
+  name: "concat_5.tmp_0"
+  min_shape: 2
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 2
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 2
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "concat_6.tmp_0"
+  min_shape: 2
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 2
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 2
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "concat_7.tmp_0"
+  min_shape: 2
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 2
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 2
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "concat_8.tmp_0"
+  min_shape: 2
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 2
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 2
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_100.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_100.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_101.tmp_0"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_101.tmp_1"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_102.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_102.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_103.tmp_0"
+  min_shape: 1
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_103.tmp_1"
+  min_shape: 1
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_104.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_104.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_105.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_105.tmp_1"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_106.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_106.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_107.tmp_0"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_107.tmp_1"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_108.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_108.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_109.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_109.tmp_1"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_110.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_110.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_111.tmp_0"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_111.tmp_1"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_112.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_112.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_113.tmp_0"
+  min_shape: 1
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_113.tmp_1"
+  min_shape: 1
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_114.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_114.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_115.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_115.tmp_1"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_116.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_116.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_117.tmp_0"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_117.tmp_1"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_118.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_118.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_119.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_119.tmp_1"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_120.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_120.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_121.tmp_0"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_121.tmp_1"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_122.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_122.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_123.tmp_0"
+  min_shape: 1
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_123.tmp_1"
+  min_shape: 1
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_124.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_124.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_125.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_125.tmp_1"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_126.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_126.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_127.tmp_0"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_127.tmp_1"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_128.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_128.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_129.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_129.tmp_1"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_130.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_130.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_131.tmp_0"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_131.tmp_1"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_132.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_132.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_133.tmp_0"
+  min_shape: 1
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_133.tmp_1"
+  min_shape: 1
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_134.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_134.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_135.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_135.tmp_1"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_136.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_136.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_137.tmp_0"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_137.tmp_1"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_69.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "conv2d_70.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "conv2d_71.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "conv2d_72.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "conv2d_73.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_74.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_75.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_76.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_77.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_78.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_79.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "conv2d_80.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "conv2d_81.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "conv2d_82.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "conv2d_83.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "conv2d_84.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "conv2d_85.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_86.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_87.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_87.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_88.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_88.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_89.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_89.tmp_1"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_90.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_90.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_91.tmp_0"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_91.tmp_1"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_92.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_92.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_93.tmp_0"
+  min_shape: 1
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_93.tmp_1"
+  min_shape: 1
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_94.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_94.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_95.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_95.tmp_1"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_96.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_96.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_97.tmp_0"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_97.tmp_1"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_98.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_98.tmp_1"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_99.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_99.tmp_1"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "conv2d_transpose_1.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "data"
+  min_shape: 9436
+  min_shape: 4
+  max_shape: 10012
+  max_shape: 4
+  opt_shape: 9796
+  opt_shape: 4
+}
+shape_range_info {
+  name: "fill_constant_1.tmp_0"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+  min_value: 0
+  max_value: 0
+  opt_value: 0
+}
+shape_range_info {
+  name: "fill_constant_11.tmp_0"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+}
+shape_range_info {
+  name: "fill_constant_13.tmp_0"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+}
+shape_range_info {
+  name: "fill_constant_3.tmp_0"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+  min_value: 20
+  max_value: 20
+  opt_value: 20
+}
+shape_range_info {
+  name: "fill_constant_5.tmp_0"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+  min_value: 1
+  max_value: 1
+  opt_value: 1
+}
+shape_range_info {
+  name: "fill_constant_7.tmp_0"
+  min_shape: 262144
+  min_shape: 64
+  max_shape: 262144
+  max_shape: 64
+  opt_shape: 262144
+  opt_shape: 64
+}
+shape_range_info {
+  name: "fill_constant_9.tmp_0"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+}
+shape_range_info {
+  name: "full_like_0.tmp_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 2
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 2
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 2
+}
+shape_range_info {
+  name: "gather_nd_0.tmp_0"
+  min_shape: 16384
+  min_shape: 2
+  max_shape: 16384
+  max_shape: 2
+  opt_shape: 16384
+  opt_shape: 2
+}
+shape_range_info {
+  name: "gather_nd_1.tmp_0"
+  min_shape: 16384
+  min_shape: 1
+  max_shape: 16384
+  max_shape: 1
+  opt_shape: 16384
+  opt_shape: 1
+}
+shape_range_info {
+  name: "gather_nd_2.tmp_0"
+  min_shape: 16384
+  min_shape: 3
+  max_shape: 16384
+  max_shape: 3
+  opt_shape: 16384
+  opt_shape: 3
+}
+shape_range_info {
+  name: "gather_nd_3.tmp_0"
+  min_shape: 16384
+  min_shape: 2
+  max_shape: 16384
+  max_shape: 2
+  opt_shape: 16384
+  opt_shape: 2
+}
+shape_range_info {
+  name: "index_sample_0.tmp_0"
+  min_shape: 216672
+  min_shape: 1
+  max_shape: 239840
+  max_shape: 1
+  opt_shape: 221664
+  opt_shape: 1
+}
+shape_range_info {
+  name: "index_sample_1.tmp_0"
+  min_shape: 433344
+  min_shape: 1
+  max_shape: 479680
+  max_shape: 1
+  opt_shape: 443328
+  opt_shape: 1
+}
+shape_range_info {
+  name: "linear_2.tmp_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 32
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 32
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 32
+}
+shape_range_info {
+  name: "linear_3.tmp_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 64
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 64
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 64
+}
+shape_range_info {
+  name: "logical_not_0.tmp_0"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+}
+shape_range_info {
+  name: "pad3d_1.tmp_0"
+  min_shape: 1
+  min_shape: 6771
+  min_shape: 4
+  min_shape: 1
+  min_shape: 1
+  max_shape: 1
+  max_shape: 7495
+  max_shape: 4
+  max_shape: 1
+  max_shape: 1
+  opt_shape: 1
+  opt_shape: 6927
+  opt_shape: 4
+  opt_shape: 1
+  opt_shape: 1
+}
+shape_range_info {
+  name: "range_0.tmp_0"
+  min_shape: 20
+  max_shape: 20
+  opt_shape: 20
+}
+shape_range_info {
+  name: "range_1.tmp_0"
+  min_shape: 16384
+  max_shape: 16384
+  opt_shape: 16384
+}
+shape_range_info {
+  name: "relu_0.tmp_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 32
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 32
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 32
+}
+shape_range_info {
+  name: "relu_1.tmp_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 64
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 64
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 64
+}
+shape_range_info {
+  name: "relu_10.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_11.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_12.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "relu_13.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "relu_14.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "relu_15.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "relu_16.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "relu_17.tmp_0"
+  min_shape: 1
+  min_shape: 256
+  min_shape: 64
+  min_shape: 64
+  max_shape: 1
+  max_shape: 256
+  max_shape: 64
+  max_shape: 64
+  opt_shape: 1
+  opt_shape: 256
+  opt_shape: 64
+  opt_shape: 64
+}
+shape_range_info {
+  name: "relu_18.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_19.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_2.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "relu_20.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_21.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_22.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_23.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_24.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_25.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_26.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_27.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_28.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_29.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_3.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "relu_30.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_31.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_32.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_33.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_34.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_35.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_36.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_37.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_38.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_39.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_4.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "relu_40.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_41.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_42.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_43.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_44.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_45.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_46.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 64
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_5.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 256
+  min_shape: 256
+  max_shape: 1
+  max_shape: 64
+  max_shape: 256
+  max_shape: 256
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 256
+  opt_shape: 256
+}
+shape_range_info {
+  name: "relu_6.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_7.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_8.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "relu_9.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "reshape2_10.tmp_0"
+  min_shape: 216672
+  min_shape: 20
+  max_shape: 239840
+  max_shape: 20
+  opt_shape: 221664
+  opt_shape: 20
+}
+shape_range_info {
+  name: "reshape2_10.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 32
+  min_shape: 20
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 32
+  max_shape: 20
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 32
+  opt_shape: 20
+}
+shape_range_info {
+  name: "reshape2_11.tmp_0"
+  min_shape: 216672
+  min_shape: 1
+  max_shape: 239840
+  max_shape: 1
+  opt_shape: 221664
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_11.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 32
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 32
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 32
+}
+shape_range_info {
+  name: "reshape2_12.tmp_0"
+  min_shape: 6771
+  min_shape: 32
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 32
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 32
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_12.tmp_1"
+  min_shape: 0
+  min_shape: 216672
+  min_shape: 1
+  max_shape: 0
+  max_shape: 239840
+  max_shape: 1
+  opt_shape: 0
+  opt_shape: 221664
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_13.tmp_0"
+  min_shape: 433344
+  min_shape: 20
+  max_shape: 479680
+  max_shape: 20
+  opt_shape: 443328
+  opt_shape: 20
+}
+shape_range_info {
+  name: "reshape2_13.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 64
+  min_shape: 20
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 64
+  max_shape: 20
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 64
+  opt_shape: 20
+}
+shape_range_info {
+  name: "reshape2_14.tmp_0"
+  min_shape: 433344
+  min_shape: 1
+  max_shape: 479680
+  max_shape: 1
+  opt_shape: 443328
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_14.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 64
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 64
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 64
+}
+shape_range_info {
+  name: "reshape2_15.tmp_0"
+  min_shape: 6771
+  min_shape: 64
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 64
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 64
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_15.tmp_1"
+  min_shape: 0
+  min_shape: 433344
+  min_shape: 1
+  max_shape: 0
+  max_shape: 479680
+  max_shape: 1
+  opt_shape: 0
+  opt_shape: 443328
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_16.tmp_0"
+  min_shape: 1
+  min_shape: 64
+  min_shape: 512
+  min_shape: 512
+  max_shape: 1
+  max_shape: 64
+  max_shape: 512
+  max_shape: 512
+  opt_shape: 1
+  opt_shape: 64
+  opt_shape: 512
+  opt_shape: 512
+}
+shape_range_info {
+  name: "reshape2_16.tmp_1"
+  min_shape: 0
+  min_shape: 64
+  min_shape: 262144
+  max_shape: 0
+  max_shape: 64
+  max_shape: 262144
+  opt_shape: 0
+  opt_shape: 64
+  opt_shape: 262144
+}
+shape_range_info {
+  name: "reshape2_17.tmp_0"
+  min_shape: 1
+  min_shape: 16384
+  max_shape: 1
+  max_shape: 16384
+  opt_shape: 1
+  opt_shape: 16384
+}
+shape_range_info {
+  name: "reshape2_17.tmp_1"
+  min_shape: 0
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 0
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 0
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "reshape2_18.tmp_0"
+  min_shape: 16384
+  min_shape: 2
+  min_shape: 2
+  max_shape: 16384
+  max_shape: 2
+  max_shape: 2
+  opt_shape: 16384
+  opt_shape: 2
+  opt_shape: 2
+}
+shape_range_info {
+  name: "reshape2_18.tmp_1"
+  min_shape: 0
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  min_shape: 2
+  max_shape: 0
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  max_shape: 2
+  opt_shape: 0
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+  opt_shape: 2
+}
+shape_range_info {
+  name: "reshape2_19.tmp_0"
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+}
+shape_range_info {
+  name: "reshape2_19.tmp_1"
+  min_shape: 0
+  min_shape: 16384
+  min_shape: 2
+  max_shape: 0
+  max_shape: 16384
+  max_shape: 2
+  opt_shape: 0
+  opt_shape: 16384
+  opt_shape: 2
+}
+shape_range_info {
+  name: "reshape2_2.tmp_0"
+  min_shape: 1
+  min_shape: 6771
+  min_shape: 3
+  max_shape: 1
+  max_shape: 7495
+  max_shape: 3
+  opt_shape: 1
+  opt_shape: 6927
+  opt_shape: 3
+}
+shape_range_info {
+  name: "reshape2_2.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 3
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 3
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 3
+}
+shape_range_info {
+  name: "reshape2_20.tmp_0"
+  min_shape: 16384
+  min_shape: 2
+  min_shape: 1
+  max_shape: 16384
+  max_shape: 2
+  max_shape: 1
+  opt_shape: 16384
+  opt_shape: 2
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_20.tmp_1"
+  min_shape: 0
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  min_shape: 1
+  max_shape: 0
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  max_shape: 1
+  opt_shape: 0
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_21.tmp_0"
+  min_shape: 128
+  min_shape: 128
+  min_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_21.tmp_1"
+  min_shape: 0
+  min_shape: 16384
+  min_shape: 1
+  max_shape: 0
+  max_shape: 16384
+  max_shape: 1
+  opt_shape: 0
+  opt_shape: 16384
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_22.tmp_0"
+  min_shape: 16384
+  min_shape: 2
+  min_shape: 3
+  max_shape: 16384
+  max_shape: 2
+  max_shape: 3
+  opt_shape: 16384
+  opt_shape: 2
+  opt_shape: 3
+}
+shape_range_info {
+  name: "reshape2_22.tmp_1"
+  min_shape: 0
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  min_shape: 3
+  max_shape: 0
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  max_shape: 3
+  opt_shape: 0
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+  opt_shape: 3
+}
+shape_range_info {
+  name: "reshape2_23.tmp_0"
+  min_shape: 128
+  min_shape: 128
+  min_shape: 3
+  max_shape: 128
+  max_shape: 128
+  max_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 3
+}
+shape_range_info {
+  name: "reshape2_23.tmp_1"
+  min_shape: 0
+  min_shape: 16384
+  min_shape: 3
+  max_shape: 0
+  max_shape: 16384
+  max_shape: 3
+  opt_shape: 0
+  opt_shape: 16384
+  opt_shape: 3
+}
+shape_range_info {
+  name: "reshape2_24.tmp_0"
+  min_shape: 16384
+  min_shape: 2
+  min_shape: 2
+  max_shape: 16384
+  max_shape: 2
+  max_shape: 2
+  opt_shape: 16384
+  opt_shape: 2
+  opt_shape: 2
+}
+shape_range_info {
+  name: "reshape2_24.tmp_1"
+  min_shape: 0
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  min_shape: 2
+  max_shape: 0
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  max_shape: 2
+  opt_shape: 0
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+  opt_shape: 2
+}
+shape_range_info {
+  name: "reshape2_25.tmp_0"
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+}
+shape_range_info {
+  name: "reshape2_25.tmp_1"
+  min_shape: 0
+  min_shape: 16384
+  min_shape: 2
+  max_shape: 0
+  max_shape: 16384
+  max_shape: 2
+  opt_shape: 0
+  opt_shape: 16384
+  opt_shape: 2
+}
+shape_range_info {
+  name: "reshape2_3.tmp_0"
+  min_shape: 6771
+  min_shape: 4
+  max_shape: 7495
+  max_shape: 4
+  opt_shape: 6927
+  opt_shape: 4
+}
+shape_range_info {
+  name: "reshape2_3.tmp_1"
+  min_shape: 0
+  min_shape: 1
+  min_shape: 6771
+  min_shape: 4
+  max_shape: 0
+  max_shape: 1
+  max_shape: 7495
+  max_shape: 4
+  opt_shape: 0
+  opt_shape: 1
+  opt_shape: 6927
+  opt_shape: 4
+}
+shape_range_info {
+  name: "reshape2_4.tmp_0"
+  min_shape: 6771
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_4.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  max_shape: 0
+  max_shape: 7495
+  opt_shape: 0
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "reshape2_5.tmp_0"
+  min_shape: 1
+  min_shape: 20
+  max_shape: 1
+  max_shape: 20
+  opt_shape: 1
+  opt_shape: 20
+}
+shape_range_info {
+  name: "reshape2_5.tmp_1"
+  min_shape: 0
+  min_shape: 20
+  max_shape: 0
+  max_shape: 20
+  opt_shape: 0
+  opt_shape: 20
+}
+shape_range_info {
+  name: "reshape2_6.tmp_0"
+  min_shape: 6771
+  min_shape: 1
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 1
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 1
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_6.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  max_shape: 0
+  max_shape: 7495
+  opt_shape: 0
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "reshape2_7.tmp_0"
+  min_shape: 6771
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_7.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  max_shape: 0
+  max_shape: 7495
+  opt_shape: 0
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "reshape2_8.tmp_0"
+  min_shape: 6771
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_8.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  max_shape: 0
+  max_shape: 7495
+  opt_shape: 0
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "reshape2_9.tmp_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 1
+}
+shape_range_info {
+  name: "reshape2_9.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 20
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 20
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 20
+}
+shape_range_info {
+  name: "scatter_0.tmp_0"
+  min_shape: 262144
+  min_shape: 64
+  max_shape: 262144
+  max_shape: 64
+  opt_shape: 262144
+  opt_shape: 64
+}
+shape_range_info {
+  name: "shape_0.tmp_0"
+  min_shape: 2
+  max_shape: 2
+  opt_shape: 2
+  min_value: 9436
+  min_value: 4
+  max_value: 10012
+  max_value: 4
+  opt_value: 9796
+  opt_value: 4
+}
+shape_range_info {
+  name: "shape_0.tmp_0_slice_1"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+  min_value: 4
+  max_value: 4
+  opt_value: 4
+}
+shape_range_info {
+  name: "squeeze_1.tmp_0"
+  min_shape: 1
+  min_shape: 6771
+  min_shape: 4
+  max_shape: 1
+  max_shape: 7495
+  max_shape: 4
+  opt_shape: 1
+  opt_shape: 6927
+  opt_shape: 4
+}
+shape_range_info {
+  name: "squeeze_1.tmp_1"
+  min_shape: 0
+  min_shape: 1
+  min_shape: 6771
+  min_shape: 4
+  min_shape: 1
+  min_shape: 1
+  max_shape: 0
+  max_shape: 1
+  max_shape: 7495
+  max_shape: 4
+  max_shape: 1
+  max_shape: 1
+  opt_shape: 0
+  opt_shape: 1
+  opt_shape: 6927
+  opt_shape: 4
+  opt_shape: 1
+  opt_shape: 1
+}
+shape_range_info {
+  name: "squeeze_2.tmp_0"
+  min_shape: 6771
+  min_shape: 64
+  max_shape: 7495
+  max_shape: 64
+  opt_shape: 6927
+  opt_shape: 64
+}
+shape_range_info {
+  name: "squeeze_2.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 1
+  min_shape: 64
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 1
+  max_shape: 64
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 1
+  opt_shape: 64
+}
+shape_range_info {
+  name: "sum_0.tmp_0"
+  min_shape: 6771
+  min_shape: 1
+  min_shape: 3
+  max_shape: 7495
+  max_shape: 1
+  max_shape: 3
+  opt_shape: 6927
+  opt_shape: 1
+  opt_shape: 3
+}
+shape_range_info {
+  name: "tile_0.tmp_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 32
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 32
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 32
+}
+shape_range_info {
+  name: "tmp_0"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+  min_value: 5
+  max_value: 5
+  opt_value: 5
+}
+shape_range_info {
+  name: "tmp_1"
+  min_shape: 1
+  max_shape: 1
+  opt_shape: 1
+}
+shape_range_info {
+  name: "tmp_10"
+  min_shape: 6771
+  min_shape: 20
+  max_shape: 7495
+  max_shape: 20
+  opt_shape: 6927
+  opt_shape: 20
+}
+shape_range_info {
+  name: "tmp_11"
+  min_shape: 6771
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 1
+}
+shape_range_info {
+  name: "tmp_12"
+  min_shape: 6771
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 1
+}
+shape_range_info {
+  name: "tmp_13"
+  min_shape: 6771
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 1
+}
+shape_range_info {
+  name: "tmp_14"
+  min_shape: 6771
+  min_shape: 20
+  max_shape: 7495
+  max_shape: 20
+  opt_shape: 6927
+  opt_shape: 20
+}
+shape_range_info {
+  name: "tmp_15"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 1
+}
+shape_range_info {
+  name: "tmp_16"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 9
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 9
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 9
+}
+shape_range_info {
+  name: "tmp_17"
+  min_shape: 6771
+  max_shape: 7495
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "tmp_18"
+  min_shape: 6771
+  max_shape: 7495
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "tmp_19"
+  min_shape: 6771
+  max_shape: 7495
+  opt_shape: 6927
+}
+shape_range_info {
+  name: "tmp_4"
+  min_shape: 6771
+  min_shape: 20
+  max_shape: 7495
+  max_shape: 20
+  opt_shape: 6927
+  opt_shape: 20
+}
+shape_range_info {
+  name: "tmp_5"
+  min_shape: 6771
+  min_shape: 1
+  min_shape: 3
+  max_shape: 7495
+  max_shape: 1
+  max_shape: 3
+  opt_shape: 6927
+  opt_shape: 1
+  opt_shape: 3
+}
+shape_range_info {
+  name: "tmp_6"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 3
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 3
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 3
+}
+shape_range_info {
+  name: "tmp_7"
+  min_shape: 6771
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 1
+}
+shape_range_info {
+  name: "tmp_8"
+  min_shape: 6771
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 1
+}
+shape_range_info {
+  name: "tmp_9"
+  min_shape: 6771
+  min_shape: 1
+  max_shape: 7495
+  max_shape: 1
+  opt_shape: 6927
+  opt_shape: 1
+}
+shape_range_info {
+  name: "transpose_0.tmp_0"
+  min_shape: 6771
+  min_shape: 32
+  min_shape: 20
+  max_shape: 7495
+  max_shape: 32
+  max_shape: 20
+  opt_shape: 6927
+  opt_shape: 32
+  opt_shape: 20
+}
+shape_range_info {
+  name: "transpose_0.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 32
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 32
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 32
+}
+shape_range_info {
+  name: "transpose_1.tmp_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 32
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 32
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 32
+}
+shape_range_info {
+  name: "transpose_1.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 32
+  min_shape: 20
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 32
+  max_shape: 20
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 32
+  opt_shape: 20
+}
+shape_range_info {
+  name: "transpose_10.tmp_0"
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  min_shape: 2
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  max_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+  opt_shape: 2
+}
+shape_range_info {
+  name: "transpose_10.tmp_1"
+  min_shape: 0
+  min_shape: 2
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 0
+  max_shape: 2
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 0
+  opt_shape: 2
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "transpose_11.tmp_0"
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "transpose_11.tmp_1"
+  min_shape: 0
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  max_shape: 0
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  opt_shape: 0
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+}
+shape_range_info {
+  name: "transpose_12.tmp_0"
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  min_shape: 1
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  max_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+  opt_shape: 1
+}
+shape_range_info {
+  name: "transpose_12.tmp_1"
+  min_shape: 0
+  min_shape: 2
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 0
+  max_shape: 2
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 0
+  opt_shape: 2
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "transpose_13.tmp_0"
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "transpose_13.tmp_1"
+  min_shape: 0
+  min_shape: 128
+  min_shape: 128
+  min_shape: 1
+  max_shape: 0
+  max_shape: 128
+  max_shape: 128
+  max_shape: 1
+  opt_shape: 0
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 1
+}
+shape_range_info {
+  name: "transpose_14.tmp_0"
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  min_shape: 3
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  max_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+  opt_shape: 3
+}
+shape_range_info {
+  name: "transpose_14.tmp_1"
+  min_shape: 0
+  min_shape: 2
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 0
+  max_shape: 2
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 0
+  opt_shape: 2
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "transpose_15.tmp_0"
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "transpose_15.tmp_1"
+  min_shape: 0
+  min_shape: 128
+  min_shape: 128
+  min_shape: 3
+  max_shape: 0
+  max_shape: 128
+  max_shape: 128
+  max_shape: 3
+  opt_shape: 0
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 3
+}
+shape_range_info {
+  name: "transpose_16.tmp_0"
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  min_shape: 2
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  max_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+  opt_shape: 2
+}
+shape_range_info {
+  name: "transpose_16.tmp_1"
+  min_shape: 0
+  min_shape: 2
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 0
+  max_shape: 2
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 0
+  opt_shape: 2
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "transpose_17.tmp_0"
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "transpose_17.tmp_1"
+  min_shape: 0
+  min_shape: 128
+  min_shape: 128
+  min_shape: 2
+  max_shape: 0
+  max_shape: 128
+  max_shape: 128
+  max_shape: 2
+  opt_shape: 0
+  opt_shape: 128
+  opt_shape: 128
+  opt_shape: 2
+}
+shape_range_info {
+  name: "transpose_2.tmp_0"
+  min_shape: 6771
+  min_shape: 32
+  min_shape: 20
+  max_shape: 7495
+  max_shape: 32
+  max_shape: 20
+  opt_shape: 6927
+  opt_shape: 32
+  opt_shape: 20
+}
+shape_range_info {
+  name: "transpose_2.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 32
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 32
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 32
+}
+shape_range_info {
+  name: "transpose_3.tmp_0"
+  min_shape: 6771
+  min_shape: 1
+  min_shape: 32
+  max_shape: 7495
+  max_shape: 1
+  max_shape: 32
+  opt_shape: 6927
+  opt_shape: 1
+  opt_shape: 32
+}
+shape_range_info {
+  name: "transpose_3.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 32
+  min_shape: 1
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 32
+  max_shape: 1
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 32
+  opt_shape: 1
+}
+shape_range_info {
+  name: "transpose_4.tmp_0"
+  min_shape: 6771
+  min_shape: 64
+  min_shape: 20
+  max_shape: 7495
+  max_shape: 64
+  max_shape: 20
+  opt_shape: 6927
+  opt_shape: 64
+  opt_shape: 20
+}
+shape_range_info {
+  name: "transpose_4.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 64
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 64
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 64
+}
+shape_range_info {
+  name: "transpose_5.tmp_0"
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 64
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 64
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 64
+}
+shape_range_info {
+  name: "transpose_5.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 64
+  min_shape: 20
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 64
+  max_shape: 20
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 64
+  opt_shape: 20
+}
+shape_range_info {
+  name: "transpose_6.tmp_0"
+  min_shape: 6771
+  min_shape: 64
+  min_shape: 20
+  max_shape: 7495
+  max_shape: 64
+  max_shape: 20
+  opt_shape: 6927
+  opt_shape: 64
+  opt_shape: 20
+}
+shape_range_info {
+  name: "transpose_6.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 20
+  min_shape: 64
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 20
+  max_shape: 64
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 20
+  opt_shape: 64
+}
+shape_range_info {
+  name: "transpose_7.tmp_0"
+  min_shape: 6771
+  min_shape: 1
+  min_shape: 64
+  max_shape: 7495
+  max_shape: 1
+  max_shape: 64
+  opt_shape: 6927
+  opt_shape: 1
+  opt_shape: 64
+}
+shape_range_info {
+  name: "transpose_7.tmp_1"
+  min_shape: 0
+  min_shape: 6771
+  min_shape: 64
+  min_shape: 1
+  max_shape: 0
+  max_shape: 7495
+  max_shape: 64
+  max_shape: 1
+  opt_shape: 0
+  opt_shape: 6927
+  opt_shape: 64
+  opt_shape: 1
+}
+shape_range_info {
+  name: "transpose_8.tmp_0"
+  min_shape: 64
+  min_shape: 262144
+  max_shape: 64
+  max_shape: 262144
+  opt_shape: 64
+  opt_shape: 262144
+}
+shape_range_info {
+  name: "transpose_8.tmp_1"
+  min_shape: 0
+  min_shape: 262144
+  min_shape: 64
+  max_shape: 0
+  max_shape: 262144
+  max_shape: 64
+  opt_shape: 0
+  opt_shape: 262144
+  opt_shape: 64
+}
+shape_range_info {
+  name: "transpose_9.tmp_0"
+  min_shape: 16384
+  min_shape: 1
+  max_shape: 16384
+  max_shape: 1
+  opt_shape: 16384
+  opt_shape: 1
+}
+shape_range_info {
+  name: "transpose_9.tmp_1"
+  min_shape: 0
+  min_shape: 1
+  min_shape: 16384
+  max_shape: 0
+  max_shape: 1
+  max_shape: 16384
+  opt_shape: 0
+  opt_shape: 1
+  opt_shape: 16384
+}
+shape_range_info {
+  name: "unsqueeze2_1.tmp_0"
+  min_shape: 1
+  min_shape: 6771
+  min_shape: 3
+  min_shape: 1
+  min_shape: 1
+  max_shape: 1
+  max_shape: 7495
+  max_shape: 3
+  max_shape: 1
+  max_shape: 1
+  opt_shape: 1
+  opt_shape: 6927
+  opt_shape: 3
+  opt_shape: 1
+  opt_shape: 1
+}
+shape_range_info {
+  name: "unsqueeze2_1.tmp_1"
+  min_shape: 0
+  min_shape: 1
+  min_shape: 6771
+  min_shape: 3
+  max_shape: 0
+  max_shape: 1
+  max_shape: 7495
+  max_shape: 3
+  opt_shape: 0
+  opt_shape: 1
+  opt_shape: 6927
+  opt_shape: 3
+}
+shape_range_info {
+  name: "unsqueeze2_2.tmp_0"
+  min_shape: 16384
+  min_shape: 1
+  max_shape: 16384
+  max_shape: 1
+  opt_shape: 16384
+  opt_shape: 1
+}
+shape_range_info {
+  name: "unsqueeze2_2.tmp_1"
+  min_shape: 0
+  min_shape: 16384
+  max_shape: 0
+  max_shape: 16384
+  opt_shape: 0
+  opt_shape: 16384
+}
+shape_range_info {
+  name: "unsqueeze2_3.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "unsqueeze2_3.tmp_1"
+  min_shape: 0
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 0
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 0
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "unsqueeze2_4.tmp_0"
+  min_shape: 1
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "unsqueeze2_4.tmp_1"
+  min_shape: 0
+  min_shape: 1
+  min_shape: 128
+  min_shape: 128
+  max_shape: 0
+  max_shape: 1
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 0
+  opt_shape: 1
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "unsqueeze2_5.tmp_0"
+  min_shape: 1
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "unsqueeze2_5.tmp_1"
+  min_shape: 0
+  min_shape: 3
+  min_shape: 128
+  min_shape: 128
+  max_shape: 0
+  max_shape: 3
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 0
+  opt_shape: 3
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "unsqueeze2_6.tmp_0"
+  min_shape: 1
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 1
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 1
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}
+shape_range_info {
+  name: "unsqueeze2_6.tmp_1"
+  min_shape: 0
+  min_shape: 2
+  min_shape: 128
+  min_shape: 128
+  max_shape: 0
+  max_shape: 2
+  max_shape: 128
+  max_shape: 128
+  opt_shape: 0
+  opt_shape: 2
+  opt_shape: 128
+  opt_shape: 128
+}

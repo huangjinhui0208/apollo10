@@ -1,0 +1,4 @@
+{
+    "cmake.sourceDirectory": "/media/ssd/apollo10/third_party/tf2",
+    "git.ignoreLimitWarning": true
+}

@@ -1,0 +1,18 @@
+{
+  "base_map_lane_count": 3,
+  "coordinate_frame": "local_cartesian",
+  "l1_to_l3_graph_reachable": true,
+  "planning_tested": false,
+  "projection_defined": false,
+  "routing_edge_count": 4,
+  "routing_node_count": 3,
+  "routing_service_tested": false,
+  "sha256": {
+    "ApolloHighway_1km.xodr": "6f168ef741387f36c6defba7b3d7887a46bc249f7542d7fbdc0810136e8f28a0",
+    "base_map.bin": "99757e16974ba13bd438f24bf1e0ab27182cafbb7c1251c05cde363ec5bf5b22",
+    "routing_map.bin": "6a7f63f2a84b80a5ae90e05518f50dff6d778827c4815336d0648b3a3cd0a1da",
+    "sim_map.bin": "f9dd8043f7613cae9d5b257839e727026aac3df93be38ee5b6332b1371b87f1a"
+  },
+  "sim_map_lane_count": 3,
+  "status": "passed"
+}
